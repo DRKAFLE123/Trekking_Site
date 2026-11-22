@@ -15,6 +15,26 @@
 - What holds trip pages back: thin or wrong data on some pages (Poon Hill days, Langtang "easy", Bhutan text, Kailash not indexed), few links from other sites, few reviews (Google 15, TripAdvisor 18), no buyer landing pages.
 - Done this month: 9 new posts, 6 rewrites, 192 old 404 addresses redirected, insurance and best-time duplicates merged, real review data, schema sameAs, Next.js security patch.
 
+## 1b. Per country, last 3 months (GSC exports 22 Nov, data to 20 Nov)
+| | USA | UK | Canada | Australia |
+|---|---|---|---|---|
+| Clicks / impressions | 30 / 5,965 | 29 / 1,727 | 8 / 749 | 8 / 933 |
+| Avg position | 24.1 | 19.3 | 15.2 | 16.9 |
+| Where clicks come from | Michael Matthews (almost all) | Matthews, How cold | Matthews | spread thin |
+| Best trip page | Nepal–Bhutan tour (pos 4.4, 583 impr, 0 clicks) | Nepal–Bhutan 6.5 | Nepal–Bhutan 6.3 | Nepal–Bhutan 1, Poon Hill 3 (tiny numbers) |
+| Main trip pages | EBC 76, ABC short 57, Upper Mustang 75, Gokyo Ri 83, Everest View 23 | Upper Mustang 76, ABC short 62, Gokyo Ri 93, Everest View 67 | Gokyo Ri 81, ABC short 74 | Gokyo Ri 86, Everest View 67 |
+
+What this says:
+- **In all four countries we are visible for Everest curiosity, not for treks.** Searches that bring impressions: Michael Matthews, how cold is Everest, helicopter to the top, cost to climb Everest, Everest without oxygen, Tibetan culture, prayer flags. These readers rarely book.
+- **Buyer searches already show us, but on pages 6–10:** upper mustang trek (US 63 impressions at 75), gokyo ri trek (85–90 everywhere), annapurna base camp short trek (55–75), everest base camp cost uk (76), nepal and bhutan holidays packages from london (71), everest view trek 7 days (AU 67), private trek nepal (US 78).
+- **Quick wins inside our own data:**
+  - "how much does it cost to climb mount everest" cluster: impressions in all four countries at 30–45. Refresh `how-expensive-is-it-to-climb-mount-everest` (and link it to the EBC trek and EBC cost post).
+  - "is nepal safe to visit": US 11.7, Canada 10. Post 44 was retitled 13 Nov; check again in December.
+  - "nepal itinerary 14 days": US 12.8 with no page built for it. Candidate post or landing page.
+  - "kathmandu to soti khola jeep cost": US 17, AU 25 (Manaslu cost post now covers transport).
+  - Helicopter cluster in the US sits at 25–35 (worse than the overall 17): the 13 Nov title fix and the new heli cost post (25 Nov) target it.
+- **Last days of the window (17–20 Nov) dip in US and UK impressions.** Two likely causes: the old insurance pages (the US/UK's biggest impression source) were redirected on 13 Nov and Google is moving their signals to post 54; and normal fluctuation. Re-check in early December before reacting.
+
 ## 2. Keywords to target (Google autocomplete, US/UK/AU/CA, 22 Nov)
 **Tier 1, money (trip pages, already exist; need upgrading):** everest base camp trek · annapurna base camp trek · annapurna circuit trek · poon hill trek · mardi himal trek · manaslu circuit trek · langtang valley trek · gokyo lakes trek · upper mustang trek · everest base camp helicopter tour · nepal bhutan tour. Each has "cost / itinerary / map / difficulty / for indian" variants in all four countries.
 
