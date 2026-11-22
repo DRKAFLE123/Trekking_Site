@@ -1,0 +1,248 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Nature Heaven — Work Report, 22 November 2026</title>
+<style>
+@page { size: A4; margin: 16mm 14mm 16mm 14mm; }
+* { box-sizing: border-box; }
+body { font-family: "Segoe UI", Arial, sans-serif; color: #1f2a24; font-size: 10.5pt; line-height: 1.5; margin: 0; }
+h1,h2,h3 { color: #1a2e1f; margin: 0; }
+.kick { letter-spacing: .28em; text-transform: uppercase; font-size: 8pt; font-weight: 700; color: #876015; }
+.cover { background: #1a2e1f; color: #fff; padding: 22mm 16mm 16mm; margin: -16mm -14mm 0; min-height: 110mm; }
+.cover h1 { color: #fff; font-size: 28pt; line-height: 1.1; margin: 8mm 0 5mm; font-weight: 800; }
+.cover p { color: rgba(255,255,255,.85); font-size: 12pt; max-width: 150mm; }
+.cover .kick { color: #dfa73b; }
+.meta { margin-top: 10mm; font-size: 9pt; color: rgba(255,255,255,.7); letter-spacing: .1em; text-transform: uppercase; }
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4mm; margin: 8mm 0 2mm; }
+.kpi { border: 1px solid #e3e0d8; border-radius: 3mm; padding: 4mm; background: #fbfaf7; }
+.kpi b { display: block; font-size: 18pt; color: #1a2e1f; line-height: 1.1; }
+.kpi span { font-size: 8.5pt; color: #555; }
+section { margin-top: 9mm; }
+h2 { font-size: 16pt; margin: 2mm 0 3mm; border-bottom: 2px solid #1a2e1f; padding-bottom: 1.5mm; }
+h3 { font-size: 11.5pt; margin: 5mm 0 2mm; }
+p { margin: 1.5mm 0; }
+ul, ol { margin: 1mm 0 2mm 5mm; padding: 0; } li { margin: .8mm 0; }
+table { width: 100%; border-collapse: collapse; margin: 2mm 0 3mm; font-size: 9.5pt; }
+th { text-align: left; background: #1a2e1f; color: #fff; font-weight: 600; padding: 1.8mm 2.2mm; }
+td { padding: 1.6mm 2.2mm; border-bottom: 1px solid #ebe8e1; vertical-align: top; }
+tr:nth-child(even) td { background: #faf9f6; }
+.n { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.st { display: inline-block; font-size: 7.5pt; font-weight: 700; padding: .4mm 2mm; border-radius: 2mm; letter-spacing: .03em; white-space: nowrap; }
+.done { background: #e3f1e5; color: #1d5e2a; } .prog { background: #fdf0d8; color: #7a5200; } .next { background: #ececec; color: #444; } .you { background: #e5eef8; color: #1f4c80; }
+.note { background: #f6f3ec; border-left: 3px solid #876015; padding: 3mm 4mm; margin: 3mm 0; font-size: 9.5pt; }
+.pb { page-break-before: always; }
+.small { font-size: 8.5pt; color: #555; }
+tr, .kpi, .note { break-inside: avoid; }
+</style></head><body>
+
+<div class="cover">
+  <div class="kick">Search engine optimisation · content · website · work report</div>
+  <h1>Work completed on natureheaventreks.com</h1>
+  <p>Everything done on 22 November 2026: website fixes and security, Google Search Console clean-up, reviews,
+  a full audit of where the site stands in the US, UK, Canada and Australia, and the complete December article programme.</p>
+  <div class="meta">Prepared 22 November 2026 · for Nature Heaven Treks &amp; Expedition Pvt. Ltd.</div>
+</div>
+
+<div class="kpis">
+  <div class="kpi"><b>192 / 192</b><span>old website addresses Google reported as "not found" now open a real page</span></div>
+  <div class="kpi"><b>11</b><span>new articles researched, written and scheduled for December (one every 3 days)</span></div>
+  <div class="kpi"><b>9</b><span>new articles published in November, on schedule</span></div>
+  <div class="kpi"><b>195 / 195</b><span>website pages checked after every change: all working</span></div>
+</div>
+
+<section>
+  <h2>1. Summary</h2>
+  <ul>
+    <li><b>Articles on schedule.</b> The automatic publisher released three new articles on 16, 19 and 22 November exactly on
+      time, and two more are ready for 25 and 28 November. In total, 9 new articles go live in November.</li>
+    <li><b>December is fully prepared.</b> Eleven new articles, each researched against competitors and checked for real
+      search demand in the US, UK, Australia and Canada, are written and scheduled for 1–31 December.</li>
+    <li><b>Google Search Console cleaned up.</b> All 192 old addresses that Google still tried to visit (left over from the
+      previous WordPress website) now lead visitors to the most relevant page instead of an error page.</li>
+    <li><b>Duplicate and thin pages merged</b> so that Google sees one strong page per topic: the two "best time to visit
+      Nepal" articles, the very short festivals article, and (earlier this month) the three travel-insurance pages.</li>
+    <li><b>Reviews and trust shown correctly.</b> The website now shows the real Google rating (4.9 from 15 reviews) with a
+      link to the Business Profile, links the TAAN badge to the company's official TAAN membership page, and tells Google
+      which social and review profiles belong to the business.</li>
+    <li><b>Security update.</b> The website software (Next.js) was upgraded to the latest patched version, after full testing.</li>
+    <li><b>Trip pages corrected</b> where facts were wrong, including the new Upper Mustang permit rule.</li>
+    <li><b>Audit and plan.</b> A per-country analysis of Google data and competitor research produced a clear plan for
+      landing pages ("money pages") that can bring bookings.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>2. Website fixes and security</h2>
+  <table>
+    <thead><tr><th>Work</th><th>What it means for the business</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>Security upgrade of the website software (Next.js 16.4.4 → 16.4.6, plus two supporting packages)</td><td>Closes 7 known security issues in the framework and 2 high-severity issues in supporting packages. Tested on a separate copy of the site before going live; all pages, the admin, the booking page (PayPal) and images were checked.</td><td><span class="st done">LIVE</span></td></tr>
+      <tr><td>Upper Mustang trip page: permit text</td><td>Nepal's cabinet changed the Upper Mustang permit on 18 November 2025 from US$500 (first 10 days) to US$50 per day in the area. The page now states the current rule. The trip price was not changed (see section 7).</td><td><span class="st done">LIVE</span></td></tr>
+      <tr><td>Langtang Valley trip: Day 3 showed no title; grade said "easy"</td><td>Day 3 (Thulo Syabru to Lama Hotel) now shows correctly; grade set to "moderate" to match the altitude (viewpoints up to about 4,773–4,984m) and our own articles.</td><td><span class="st done">LIVE</span></td></tr>
+      <tr><td>Everest trips: Kala Patthar height</td><td>Corrected to 5,545m (18,192ft) where pages said 5,555m or 18,519ft.</td><td><span class="st done">LIVE</span></td></tr>
+      <tr><td>Nepal–Bhutan tour: text copied from an Everest trek</td><td>Accommodation and meals no longer mention "teahouses in the Everest region". Neutral wording is in place until we receive the real hotel and meal details.</td><td><span class="st done">LIVE</span></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2>3. Google Search Console clean-up</h2>
+  <p>Before the new website, natureheaventreks.com ran an older WordPress site. Google still remembered many of its addresses
+  (for example <i>/st_tour/…</i>, <i>/package/everest-base-camp/</i>, <i>/langtang-region-trek/</i>) and reported 192 of them as
+  "Not found (404)".</p>
+  <table>
+    <thead><tr><th>Group</th><th class="n">Addresses</th><th>Action</th></tr></thead>
+    <tbody>
+      <tr><td>Already covered by the redirects created in September–October</td><td class="n">138</td><td>Checked: each opens the right page. Google simply had not re-visited them yet.</td></tr>
+      <tr><td>Still broken</td><td class="n">54</td><td>Each one now sends visitors to the closest live page: trips (e.g. /package/everest-view-trek → Everest View trek), regions (e.g. /langtang-region-trek → Langtang region), articles (e.g. /larka-pass → the Larkya La article) or the relevant section.</td></tr>
+      <tr><td><b>Total, re-tested on the live site</b></td><td class="n"><b>192</b></td><td><b>All 192 now open a working page.</b> Google's validation is running; the error count will drop over the next 1–2 weeks.</td></tr>
+    </tbody>
+  </table>
+  <p>Other items in the report were reviewed: the 38 "page with redirect" entries are intended (old addresses moving to new ones),
+  and the pages "blocked by robots" are the admin and system areas, which should stay private. One trip page, <b>Kailash and
+  Lake Mansarovar</b>, was read by Google but not indexed, which usually means it needs more content; it is on the list for
+  trip-page upgrades.</p>
+
+  <h3>Duplicate and thin pages merged</h3>
+  <ul>
+    <li>"Best Time to Visit Nepal – Season by Season" redirected to the stronger month-by-month article, which was also cleaned
+      up (duplicate heading removed) and given a better Google title.</li>
+    <li>The 107-word "Culture &amp; Festivals" article redirected to the full festival guide.</li>
+    <li>Two articles that linked to these pages now link to the right pages directly.</li>
+  </ul>
+</section>
+
+<section class="pb">
+  <h2>4. Reviews, Business Profile and trust</h2>
+  <table>
+    <thead><tr><th>Item</th><th>Before</th><th>Now</th></tr></thead>
+    <tbody>
+      <tr><td>Google Reviews card on the homepage</td><td>"5.0", no link</td><td>4.9 from 15 Google reviews, linked to the Google Business Profile</td></tr>
+      <tr><td>TripAdvisor card</td><td>Showed a "Certificate of Excellence" badge (an award TripAdvisor stopped in 2020)</td><td>Badge removed; rating and count left as they are until confirmed</td></tr>
+      <tr><td>TAAN badge in the footer</td><td>Linked to TAAN's homepage</td><td>Links to our official TAAN member page (Reg. No. 609542259)</td></tr>
+      <tr><td>Business details for Google</td><td>No links between the website and its profiles</td><td>The website now tells Google that the Facebook, Instagram, YouTube, TripAdvisor and Google Business profiles belong to this business. This helps Google connect the reviews and the Business Profile to the website.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2>5. Audit: where the website stands abroad</h2>
+  <p>Google Search Console data for the last 3 months, filtered by country:</p>
+  <table>
+    <thead><tr><th>Country</th><th class="n">Clicks</th><th class="n">Times shown</th><th class="n">Avg. position</th></tr></thead>
+    <tbody>
+      <tr><td>United States</td><td class="n">30</td><td class="n">5,965</td><td class="n">24.1</td></tr>
+      <tr><td>United Kingdom</td><td class="n">29</td><td class="n">1,727</td><td class="n">19.3</td></tr>
+      <tr><td>Canada</td><td class="n">8</td><td class="n">749</td><td class="n">15.2</td></tr>
+      <tr><td>Australia</td><td class="n">8</td><td class="n">933</td><td class="n">16.9</td></tr>
+    </tbody>
+  </table>
+  <ul>
+    <li><b>Google already shows the site abroad several thousand times a month,</b> and the number is growing.</li>
+    <li><b>Most visits come from Everest stories</b> (e.g. Michael Matthews, how cold is Everest, helicopters on Everest).
+      These bring readers, but rarely bookings.</li>
+    <li><b>The trip pages, where bookings happen, are still on Google pages 6–10</b> for searches such as "upper mustang trek",
+      "gokyo ri trek", "annapurna base camp short trek" and "everest base camp cost uk". The one strong exception is the
+      <b>Nepal–Bhutan tour</b>, already in the top 6 in all four countries for "bhutan itinerary 14 days".</li>
+    <li>To move trip pages up, three things are needed: correct and complete trip information, landing pages for buyer
+      searches, and more reviews and links from other trusted websites.</li>
+  </ul>
+
+  <h3>Competitor research (8 Nepal trekking companies)</h3>
+  <ul>
+    <li>Most competitors publish little or nothing for winter (January–February). Our December programme fills this gap.</li>
+    <li>Several have buyer pages for family treks, luxury Everest treks and winter packages.</li>
+    <li><b>None of them has country pages</b> such as "Everest Base Camp trek from the UK / USA / Australia / Canada",
+      although people search for these in every one of those countries. This is the clearest opportunity.</li>
+  </ul>
+
+  <h3>Recommended landing pages ("money pages")</h3>
+  <ol>
+    <li>Everest Base Camp trek from the UK (then USA, Australia, Canada)</li>
+    <li>Private trekking in Nepal (upgrade of the existing page)</li>
+    <li>Why book with a local, TAAN-registered company (licence, reviews, prices compared with international operators)</li>
+    <li>Family treks in Nepal</li>
+    <li>Luxury Everest Base Camp trek with helicopter return</li>
+    <li>Winter treks in Nepal</li>
+  </ol>
+  <p class="small">These need one new page type in the website admin so that all text stays editable by the team; this is the next technical step.</p>
+</section>
+
+<section class="pb">
+  <h2>6. Articles</h2>
+  <h3>November (published automatically, or scheduled)</h3>
+  <table>
+    <thead><tr><th>Date</th><th>Article</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>16 Nov</td><td>Can You Trek in Nepal Without a Guide? 2026 Rules by Region</td><td><span class="st done">LIVE</span></td></tr>
+      <tr><td>19 Nov</td><td>Everest Base Camp Trek Cost 2026: Full Price Breakdown</td><td><span class="st done">LIVE</span></td></tr>
+      <tr><td>22 Nov</td><td>Best Treks in Nepal for Beginners: 7 Easy Routes Ranked</td><td><span class="st done">LIVE</span></td></tr>
+      <tr><td>25 Nov</td><td>Everest Helicopter Tour Cost 2026: Shared vs Private Prices</td><td><span class="st prog">SCHEDULED</span></td></tr>
+      <tr><td>28 Nov</td><td>Poon Hill vs Mardi Himal: Which Short Trek Should You Choose?</td><td><span class="st prog">SCHEDULED</span></td></tr>
+    </tbody>
+  </table>
+
+  <h3>December (all written and scheduled today, 09:00 Nepal time)</h3>
+  <table>
+    <thead><tr><th>Date</th><th>Article</th><th>Main search it targets</th></tr></thead>
+    <tbody>
+      <tr><td>1 Dec</td><td>Trekking in Nepal in January: Best Treks, Weather &amp; Tips</td><td>trekking in nepal in january</td></tr>
+      <tr><td>4 Dec</td><td>Everest Base Camp Trek in January and February: Winter Guide</td><td>everest base camp trek in january / february</td></tr>
+      <tr><td>7 Dec</td><td>Annapurna Circuit Trek Cost 2027</td><td>annapurna circuit trek cost</td></tr>
+      <tr><td>10 Dec</td><td>Annapurna Circuit Itinerary: 7, 10, 12 and 14 Days</td><td>annapurna circuit trek itinerary</td></tr>
+      <tr><td>13 Dec</td><td>Is It Safe to Trek to Everest Base Camp? The Real Risks</td><td>is it safe to trek to everest base camp</td></tr>
+      <tr><td>16 Dec</td><td>Langtang Valley Trek Itinerary: The New Route After the 2026 Flood</td><td>langtang valley trek itinerary</td></tr>
+      <tr><td>19 Dec</td><td>How Much to Tip Trekking Guides and Porters in Nepal</td><td>how much to tip nepal trekking guide</td></tr>
+      <tr><td>22 Dec</td><td>Gokyo Lakes Trek: Itinerary, Cost and Route to Gokyo Ri</td><td>gokyo lakes trek itinerary / cost</td></tr>
+      <tr><td>25 Dec</td><td>Upper Mustang Trek Cost 2027: The New US$50-a-Day Permit</td><td>upper mustang trek cost / permit</td></tr>
+      <tr><td>28 Dec</td><td>Cheapest and Shortest Treks in Nepal</td><td>cheapest trek in nepal</td></tr>
+      <tr><td>31 Dec</td><td>Best Treks in Nepal in Spring 2027: March, April and May</td><td>best spring treks in nepal</td></tr>
+    </tbody>
+  </table>
+  <p>Every article was researched before writing: real search demand checked in the US, UK, Australia and Canada, competitor
+  articles read, and every price, permit fee, altitude and route change checked against current sources (for example the TAAN
+  advisory on the new Langtang route and the cabinet decision on the Upper Mustang permit). Each article links to the matching
+  trip pages and shows a trip card, and every photo was checked before use.</p>
+</section>
+
+<section>
+  <h2>7. Findings that need a decision from Nature Heaven</h2>
+  <table>
+    <thead><tr><th>Finding</th><th>Why it matters</th></tr></thead>
+    <tbody>
+      <tr><td><b>Upper Mustang permit is now US$50 a day</b> (since 18 Nov 2025). On our 13-day trip that is about US$350 instead of US$500.</td><td>Either lower the trip price (stronger offer than competitors still quoting US$500) or keep the margin.</td></tr>
+      <tr><td>Langtang 13-day trip still starts at Syabrubesi</td><td>Syabrubesi was badly damaged by the August 2026 flood; treks now start at Dhunche or Thulo Syabru (like our 9-day trip).</td></tr>
+      <tr><td>Poon Hill trip: 7 days, 9 days or 8 nights?</td><td>The page shows three different lengths. Please confirm the real itinerary.</td></tr>
+      <tr><td>Prices that look inconsistent</td><td>ABC Short (9 days) US$666 vs Poon Hill (7 days) US$1,066; Annapurna Circuit with Tilicho (16 days) cheaper than the 14-day Circuit.</td></tr>
+      <tr><td>Nepal–Bhutan tour: hotels and meals</td><td>Please send the hotel standard and meals in Bhutan so the page can be completed.</td></tr>
+      <tr><td>Two "Everest Base Camp heli tour" products (US$1,200 and US$1,300)</td><td>Google sees two pages for the same tour. We suggest keeping one and redirecting the other.</td></tr>
+      <tr><td>Krishna Ghimire's title</td><td>The website profile says "CEO / Expedition and Trekking Guide"; the article bylines say "Senior Himalayan Specialist". Please confirm one.</td></tr>
+      <tr><td>Homepage "Why travel with us" boxes</td><td>They currently show default text (e.g. "TripAdvisor Choice Award", "Oxygen Supported", "Zero single-use plastic"). Please confirm which are true; the rest should be removed.</td></tr>
+      <tr><td>Two images in the media library</td><td>Two AI-made images contain wrong facts (wrong heights, the old website address). They should not be used.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2>8. How Nature Heaven can help the rankings</h2>
+  <ul>
+    <li><b>Reviews:</b> ask every past client for a Google review. Going from 15 to 50+ reviews changes how the business and the
+      website look in Google.</li>
+    <li><b>Links:</b> ask partner agencies, associations and clients' blogs to link to the website.</li>
+    <li><b>Please avoid clicking the website in Google from company devices.</b> These clicks make our Search Console data look
+      better than it is and make it harder to measure real progress.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>9. Next steps</h2>
+  <table>
+    <thead><tr><th>Next</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>Trip page upgrades (cost table, permits, best time, FAQ) for the main treks, starting with Everest Base Camp and Kailash</td><td><span class="st you">NEEDS TRIP FACTS</span></td></tr>
+      <tr><td>New page type in the admin for landing pages, then the "EBC from the UK" and "Private trekking" pages</td><td><span class="st next">NEXT</span></td></tr>
+      <tr><td>Refresh of the "cost to climb Everest" article (shown in all four countries but on page 3–4)</td><td><span class="st next">NEXT</span></td></tr>
+      <tr><td>Search Console check of all titles changed in October–November; monthly report at the end of November</td><td><span class="st next">LATE NOVEMBER</span></td></tr>
+      <tr><td>January article programme (research and topic list for approval)</td><td><span class="st next">DECEMBER</span></td></tr>
+    </tbody>
+  </table>
+</section>
+
+</body></html>
