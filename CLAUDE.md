@@ -167,6 +167,17 @@ Targets: 100–300 real Google clicks/month by end of Nov 2026, 1,000–2,000 by
       Waiting for Aryan: TripAdvisor rating/count (site blocks bots), Facebook card numbers (5.0 unverified), GBP share link,
       homepage "Why" defaults (hard-coded "Award Winner/TripAdvisor Choice Award", "Oxygen Supported", "Eco") are unverified
       claims shown because the CMS list is empty. Next.js 16.4.4 flagged by build as having a known vulnerability (upgrade).
+- [x] 22 Nov: Next.js 16.4.6 security upgrade (dca6d55; tested in a worktree, live verified 195/195, head unchanged).
+      December calendar SCHEDULED (09:00 Nepal), all researched with sources in seo-plan/posts/2026-12-*.md:
+      101 trekking-in-nepal-in-january (1 Dec), 102 everest-base-camp-trek-in-january-and-february (4), 103 annapurna-circuit-trek-cost (7),
+      104 annapurna-circuit-trek-itinerary (10), 105 is-it-safe-to-trek-to-everest-base-camp (13), 106 langtang-valley-trek-itinerary (16),
+      107 how-much-to-tip-trekking-guides-and-porters-in-nepal (19), 108 gokyo-lakes-trek-itinerary-and-cost (22),
+      109 upper-mustang-trek-cost-and-permits (25), 110 cheapest-and-shortest-treks-in-nepal (28), 111 best-treks-in-nepal-in-spring (31).
+      Helper: `bash scripts/.out/new-post.sh <md> "<tags>" "<trek ids>" <card> <ISO>` (check blocks/tags after; re-run post-extras if 0).
+      Facts found that need client action: Upper Mustang permit is US$50/day since 18 Nov 2025 (trek 29 page still says US$500);
+      Langtang 9-day Day 3 title empty, 13-day still starts at Syabrubesi; Poon Hill inclusions "8 nights"; Dole 4,038 vs 4,200m;
+      Kala Patthar 5,545 vs 5,555m; ABC short US$666 vs Poon Hill US$1,066; AC Tilicho 16d cheaper than AC 14d;
+      media #891 and #923 are AI images with wrong facts (do not use); blog categories messy (Travel info/trek/Blog).
 - [ ] A6 Client stops self-clicking
 - [~] B Month 1 posts. Post 1 "Mardi Himal Trek Difficulty" is CMS draft **id 90** (30 Oct), waiting for Aryan to
       review/publish in the admin. Converter: `scripts/.out/md-to-draft.ts` (FILE=<md> DRY=1 → then without DRY). Source file:
