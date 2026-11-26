@@ -1,0 +1,3868 @@
+{
+ "savedAt": "2026-11-26T09:02:01.277Z",
+ "overview": {
+  "root": {
+   "type": "root",
+   "format": "",
+   "indent": 0,
+   "version": 1,
+   "children": [
+    {
+     "type": "paragraph",
+     "format": "left",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "mode": "normal",
+       "text": "The ",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": "Everest View Trek (",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 1,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": "also known as the Everest Panorama Trek) is a great short Himalayan adventure for those who want to experience the beauty of the Everest area without having to go all the way to Everest Base Camp. It's in the Khumbu region of Nepal and takes you through some stunning mountain scenery, traditional Sherpa villages, Buddhist culture and lovely forest trails. It's a very good option for people with limited time who simply want to see the view of Mount Everest and the other great Himalayan peaks.",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "textStyle": "",
+     "textFormat": 0
+    },
+    {
+     "type": "paragraph",
+     "format": "left",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "mode": "normal",
+       "text": "It starts with the flight from Kathmandu to Lukla, then the trek through the Dudh Koshi valley (crossing suspension bridges and passing through the various traditional mountain villages), to ",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": "Namche Bazaar (3,440 m) which is",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 1,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": " the cultural and commercial hub of the Khumbu. There's time to acclimatise and explore before you head on to the famous ",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": "Hotel Everest View (approx 3,880 m)",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 1,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": " where you can look out over Everest, Ama Dablam, Lhotse, Nuptse, Thamserku and the surrounding Himalayan peaks. Depending on the itinerary you may also make a trip to the traditional Sherpa villages of Khumjung and Khunde to get a feel for the way of life, the monasteries and the Buddhist traditions.",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "textStyle": "",
+     "textFormat": 0
+    },
+    {
+     "type": "paragraph",
+     "format": "left",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "mode": "normal",
+       "text": "The ",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": "7 day Everest Panorama Trek",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 1,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": " is generally regarded as a moderate trek, suitable for the reasonably fit and someone who has got a good level of preparation for walking at altitude. It's a shorter trek than the Everest Base Camp trek so you don't need to be quite as fit, but proper acclimatisation and a steady walking pace are still very much the order of the day. Nature Heaven Treks & Expedition run the trek with experienced local guides, accommodation and all the necessary trekking gear so you get the opportunity to experience the mountain scenery and the Sherpa culture of the Everest region.",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "textStyle": "",
+     "textFormat": 0
+    }
+   ],
+   "direction": null
+  }
+ },
+ "tripInfoSections": [
+  {
+   "id": "6aa9321d95b49640a4429f5b",
+   "title": "1. Accommodation",
+   "icon": "accommodation",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "tag": "ul",
+       "type": "list",
+       "start": 1,
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "type": "listitem",
+         "value": 1,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Accommodation is not normally required as this is a one-day sightseeing tour.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 2,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Travelers can stay at their preferred hotel in Kathmandu.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 3,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Hotel pickup and drop-off can be arranged according to the tour package.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 4,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Additional hotel nights can be arranged upon request.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 5,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Extra accommodation costs are not included unless specifically stated in the package.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        }
+       ],
+       "listType": "bullet",
+       "direction": null
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aa9327295b49640a4429f5c",
+   "title": "2. Food & Meals",
+   "icon": "food",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "tag": "ul",
+       "type": "list",
+       "start": 1,
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "type": "listitem",
+         "value": 1,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Breakfast depends on the selected hotel or tour package.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 2,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Lunch is generally not included unless specifically mentioned.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 3,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Kathmandu offers a wide range of Nepalese and international restaurants.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 4,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Vegetarian and other dietary preferences can generally be accommodated.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 5,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Personal snacks, drinks, and specialty beverages are usually at the traveler's own expense.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        }
+       ],
+       "listType": "bullet",
+       "direction": null
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aa932fc95b49640a4429f5d",
+   "title": "3. Water & Hydration",
+   "icon": "water",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "tag": "ul",
+       "type": "list",
+       "start": 1,
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "type": "listitem",
+         "value": 1,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Carry a reusable water bottle during the sightseeing tour.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 2,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Safe drinking water is available at hotels, restaurants, and shops.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 3,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Bottled water can be purchased throughout Kathmandu.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 4,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Stay hydrated, particularly during warmer months.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 5,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Avoid drinking water from unverified sources.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        }
+       ],
+       "listType": "bullet",
+       "direction": null
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aa9331a95b49640a4429f5e",
+   "title": "4. Luggage Limits",
+   "icon": "luggage",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "tag": "ul",
+       "type": "list",
+       "start": 1,
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "type": "listitem",
+         "value": 1,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Carry a small daypack for essential personal belongings.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 2,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Comfortable walking shoes are recommended.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 3,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Bring sunglasses and sunscreen for outdoor sightseeing.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 4,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Carry a rain jacket or umbrella during the monsoon season.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 5,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Keep important documents, valuables, and electronic items secure.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        }
+       ],
+       "listType": "bullet",
+       "direction": null
+      },
+      {
+       "tag": "h3",
+       "type": "heading",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aa9333295b49640a4429f5f",
+   "title": "5. Altitude Safety",
+   "icon": "flights",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "tag": "ul",
+       "type": "list",
+       "start": 1,
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "type": "listitem",
+         "value": 1,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "No domestic flight is required for the Kathmandu Valley Tour.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 2,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "The tour operates entirely within Kathmandu Valley.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 3,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Private transportation can be arranged between sightseeing destinations.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 4,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Hotel pickup and drop-off are available according to the package.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 5,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Kathmandu traffic may affect travel time between attractions.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        }
+       ],
+       "listType": "bullet",
+       "direction": null
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aa9335095b49640a4429f60",
+   "title": "6. Travel Insurance",
+   "icon": "insurance",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "tag": "ul",
+       "type": "list",
+       "start": 1,
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "type": "listitem",
+         "value": 1,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Travel insurance is not included in the standard tour package.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 2,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Travelers are responsible for arranging their own travel insurance.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 3,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Insurance should provide suitable medical and travel protection.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 4,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Keep your insurance details and emergency contact information accessible.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 5,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Personal medical and travel-related expenses are not included.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        }
+       ],
+       "listType": "bullet",
+       "direction": null
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aa9336895b49640a4429f61",
+   "title": "7. Guide & Porters",
+   "icon": "visa",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "tag": "ul",
+       "type": "list",
+       "start": 1,
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "type": "listitem",
+         "value": 1,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Travelers must have a valid passport to enter Nepal.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 2,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "A Nepal tourist visa is required for travelers who are subject to Nepal's visa requirements.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 3,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Visa fees are not included in the tour package.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 4,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Keep passport and visa details safely accessible.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 5,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Carry copies or digital backups of important travel documents.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        }
+       ],
+       "listType": "bullet",
+       "direction": null
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aa9338095b49640a4429f62",
+   "title": "8. Health & Safety",
+   "icon": "health",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "tag": "ul",
+       "type": "list",
+       "start": 1,
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "type": "listitem",
+         "value": 1,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "The tour involves normal city walking and sightseeing.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 2,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Wear comfortable footwear for walking around heritage sites.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 3,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Carry personal medicines if required.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 4,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Use sunscreen and stay hydrated during outdoor activities.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 5,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Follow the guide's instructions at busy or crowded heritage sites.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        }
+       ],
+       "listType": "bullet",
+       "direction": null
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aa9339e95b49640a4429f63",
+   "title": "9. Electricity & Wi-Fi",
+   "icon": "electricity",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "tag": "ul",
+       "type": "list",
+       "start": 1,
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "type": "listitem",
+         "value": 1,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Electricity is widely available throughout Kathmandu.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 2,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Wi-Fi is commonly available at hotels, restaurants, and cafés.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 3,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Mobile networks generally provide connectivity in the city.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 4,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Carry a power bank if you will use your phone or camera throughout the day.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 5,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Charging facilities depend on the individual hotel or establishment.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        }
+       ],
+       "listType": "bullet",
+       "direction": null
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aa933cc95b49640a4429f65",
+   "title": "10.  Hot Shower",
+   "icon": "shower",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "tag": "ul",
+       "type": "list",
+       "start": 1,
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "type": "listitem",
+         "value": 1,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Hot showers are generally available at tourist-standard hotels in Kathmandu.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 2,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Shower facilities depend on your selected accommodation.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 3,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Hot water availability may vary between hotels.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 4,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "No shower facility is required during the sightseeing program itself.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        },
+        {
+         "type": "listitem",
+         "value": 5,
+         "format": "",
+         "indent": 0,
+         "version": 1,
+         "children": [
+          {
+           "mode": "normal",
+           "text": "Additional hotel facilities are subject to the accommodation arrangement.",
+           "type": "text",
+           "style": "",
+           "detail": 0,
+           "format": 0,
+           "version": 1
+          }
+         ],
+         "direction": null
+        }
+       ],
+       "listType": "bullet",
+       "direction": null
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  }
+ ],
+ "faqs": [
+  {
+   "id": "6aa923fe95b49640a4429ed8",
+   "question": "1. What is the Everest View Trek?",
+   "category": "general",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The Everest View Trek is a short Himalayan trek through the Khumbu region that offers spectacular views of Mount Everest, Sherpa villages, Buddhist culture, and Himalayan landscapes.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9258295b49640a4429ed9",
+   "question": "2. How difficult is the Everest View Trek?",
+   "category": "general",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "It is generally considered a moderate trek. The main challenges are uphill trails, uneven terrain, several hours of walking, and altitude.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9259b95b49640a4429eda",
+   "question": "3. How long is the Everest View Trek?",
+   "category": "general",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The standard itinerary takes 7 days, including Kathmandu, Lukla flights, trekking, the Everest View excursion, and the return journey.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa925ad95b49640a4429edb",
+   "question": "4. What is the highest point of the trek?",
+   "category": "general",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The main viewpoint is around the Everest View Hotel at approximately 3,880 meters.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "tag": "h3",
+       "type": "heading",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa925be95b49640a4429edc",
+   "question": "5. Is the trek suitable for beginners?",
+   "category": "general",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, it can be suitable for fit beginners with proper preparation, a gradual pace, and appropriate acclimatization.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa925d295b49640a4429edd",
+   "question": "1. Do I need previous trekking experience?",
+   "category": "prep_fitness",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "No. Previous experience is useful but not essential.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "tag": "h3",
+       "type": "heading",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa925eb95b49640a4429ede",
+   "question": "2. What level of fitness is required?",
+   "category": "prep_fitness",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "A good level of cardiovascular fitness and leg endurance is recommended.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9261095b49640a4429edf",
+   "question": "3. How should I prepare?",
+   "category": "prep_fitness",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Regular hiking, walking, stair climbing, cycling, jogging, and strength training are effective preparation.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9262b95b49640a4429ee0",
+   "question": "4. How many hours do we walk each day?",
+   "category": "prep_fitness",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Most trekking days involve approximately 3–6 hours of walking depending on the route and conditions.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "tag": "h3",
+       "type": "heading",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9264495b49640a4429ee1",
+   "question": "5. Can older trekkers join?",
+   "category": "prep_fitness",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, provided they are physically prepared and comfortable with the altitude and walking requirements.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9265b95b49640a4429ee2",
+   "question": "1. What permits are required?",
+   "category": "permits",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The trek generally requires the Sagarmatha National Park Entry Permit and the applicable local Khumbu entry/fee requirement.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "tag": "h3",
+       "type": "heading",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9267a95b49640a4429ee3",
+   "question": "2. Are permits included?",
+   "category": "permits",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Permits are included when specifically listed in the trekking package.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9268f95b49640a4429ee4",
+   "question": "3. Who arranges the permits?",
+   "category": "permits",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The trekking company generally arranges the required permits for organized trekking packages.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9269895b49640a4429ee5",
+   "question": "4. Do I need to carry my passport?",
+   "category": "permits",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes. Carry your identification and passport information securely.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9269f95b49640a4429ee6",
+   "question": "5. Can permit fees change?",
+   "category": "permits",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes. Government and local fees may change according to current regulations.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9270995b49640a4429ee7",
+   "question": "1. Is travel insurance necessary?",
+   "category": "insurance_visa",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Comprehensive travel insurance is strongly recommended.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9271b95b49640a4429ee8",
+   "question": "2. Should insurance cover helicopter evacuation?",
+   "category": "insurance_visa",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes. High-altitude emergency evacuation coverage is advisable.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9272395b49640a4429ee9",
+   "question": "3. Does insurance cover altitude sickness?",
+   "category": "insurance_visa",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Coverage depends on your policy. Check the specific terms before purchasing insurance.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "tag": "h3",
+       "type": "heading",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9272a95b49640a4429eea",
+   "question": "4. What happens during an emergency?",
+   "category": "insurance_visa",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Your guide and trekking company will coordinate first aid, descent, medical assistance, or evacuation as required.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9277b95b49640a4429eeb",
+   "question": "5. Should I carry insurance documents?",
+   "category": "insurance_visa",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes. Keep your policy information and emergency contact details accessible throughout the trek.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9279395b49640a4429eec",
+   "question": "1. Will I have a professional trekking guide?",
+   "category": "guides_staff",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, when guide service is included in your package.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa927ab95b49640a4429eed",
+   "question": "2. Are guides experienced?",
+   "category": "guides_staff",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The trekking team should include experienced staff familiar with the Everest region and high-altitude trekking.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa927b395b49640a4429eee",
+   "question": "3. Will the guide speak English?",
+   "category": "guides_staff",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "An English-speaking guide is generally provided when specified in the package.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa927bb95b49640a4429eef",
+   "question": "4. Are porters available?",
+   "category": "guides_staff",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Porter service depends on the selected package.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa927c495b49640a4429ef0",
+   "question": "5. Can the guide help during emergencies?",
+   "category": "guides_staff",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes. Guides assist with first aid, communication, evacuation coordination, and other emergency procedures.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9281a95b49640a4429ef1",
+   "question": "1. What type of accommodation is provided?",
+   "category": "accommodation_facilities",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Teahouse and trekking-lodge accommodation is generally provided during the trek.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9282f95b49640a4429ef2",
+   "question": "2. Are private rooms available?",
+   "category": "accommodation_facilities",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Private rooms may be available depending on the lodge and season, but twin-sharing accommodation is commonly arranged.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9283895b49640a4429ef3",
+   "question": "3. Are bathrooms available?",
+   "category": "accommodation_facilities",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, although shared bathrooms are common in mountain lodges.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9283f95b49640a4429ef4",
+   "question": "4. Is hot water available?",
+   "category": "accommodation_facilities",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Hot showers may be available for an additional fee.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "tag": "h3",
+       "type": "heading",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9284795b49640a4429ef5",
+   "question": "5. Is electricity available?",
+   "category": "accommodation_facilities",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Electricity and charging facilities are available in many settlements, but availability and fees vary.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9289b95b49640a4429ef6",
+   "question": "1. What meals are included?",
+   "category": "food_drinks",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Breakfast, lunch, and dinner are generally included during trekking days.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa928ac95b49640a4429ef7",
+   "question": "2. Is vegetarian food available?",
+   "category": "food_drinks",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes. Vegetarian options are widely available.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa928b395b49640a4429ef8",
+   "question": "3. Can vegan meals be arranged?",
+   "category": "food_drinks",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Vegan meals can generally be arranged with advance notice.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "tag": "h3",
+       "type": "heading",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa928b795b49640a4429ef9",
+   "question": "4. What is Dal Bhat?",
+   "category": "food_drinks",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Dal Bhat is a traditional Nepali meal consisting primarily of rice, lentil soup, vegetables, and accompanying side dishes.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa928c595b49640a4429efa",
+   "question": "5. Can I buy snacks?",
+   "category": "food_drinks",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes. Snacks and drinks are available in many villages.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9291995b49640a4429efb",
+   "question": "1. What is the best season?",
+   "category": "weather_seasons",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Spring and autumn are generally considered the best seasons.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9292795b49640a4429efc",
+   "question": "2. How is spring?",
+   "category": "weather_seasons",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Spring generally offers favorable trekking conditions, good visibility, and blooming rhododendrons.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9292d95b49640a4429efd",
+   "question": "3. How is autumn?",
+   "category": "weather_seasons",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Autumn generally provides stable weather, clear skies, and excellent mountain visibility.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9293a95b49640a4429efe",
+   "question": "4. Can I trek in winter?",
+   "category": "weather_seasons",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, with suitable equipment and preparation, although temperatures are much colder.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9294395b49640a4429eff",
+   "question": "5. Can I trek during monsoon?",
+   "category": "weather_seasons",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, but rainfall, cloud, slippery trails, and flight disruptions may occur.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa9299795b49640a4429f00",
+   "question": "1. Is the trek safe?",
+   "category": "health_safety",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The trek can be undertaken safely with appropriate preparation, experienced support, and responsible trekking practices.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "tag": "h3",
+       "type": "heading",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa929aa95b49640a4429f01",
+   "question": "2. What are the symptoms of altitude sickness?",
+   "category": "health_safety",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Common symptoms include headache, nausea, dizziness, fatigue, loss of appetite, and sleep difficulties.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "tag": "h3",
+       "type": "heading",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa929b795b49640a4429f02",
+   "question": "3. How can I prevent AMS?",
+   "category": "health_safety",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Ascend gradually, stay hydrated, rest properly, eat sufficiently, and communicate symptoms immediately.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa929c395b49640a4429f03",
+   "question": "4. Are medical facilities available?",
+   "category": "health_safety",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Basic medical services are available in some larger settlements, but facilities are limited in remote areas.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa929cd95b49640a4429f04",
+   "question": "5. Should I carry personal medication?",
+   "category": "health_safety",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes. Carry enough personal medication for the entire trip.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa929d695b49640a4429f05",
+   "question": "1. What equipment is essential?",
+   "category": "packing_gear",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Trekking boots, warm clothing, waterproof layers, sunglasses, sunscreen, water bottles, personal medication, and a daypack are essential.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa92a3095b49640a4429f06",
+   "question": "2. Do I need a sleeping bag?",
+   "category": "packing_gear",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "A sleeping bag is recommended, especially during colder seasons.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa92a3995b49640a4429f07",
+   "question": "3. Are trekking poles necessary?",
+   "category": "packing_gear",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "They are optional but useful on steep and uneven sections.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa92a4295b49640a4429f08",
+   "question": "4. Can I rent trekking gear?",
+   "category": "packing_gear",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Trekking equipment can commonly be rented or purchased in Kathmandu, although availability varies.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa92a9895b49640a4429f09",
+   "question": "5. Do I need waterproof clothing?",
+   "category": "packing_gear",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes. Waterproof protection is useful because mountain weather can change quickly.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa92aad95b49640a4429f0a",
+   "question": "1. How can I book the Everest View Trek?",
+   "category": "booking_payments",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "You can book through the trekking company's official booking process by providing your required personal and travel information.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa92abd95b49640a4429f0b",
+   "question": "2. How much deposit is required?",
+   "category": "booking_payments",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The required deposit depends on the trekking company's booking policy and should be confirmed at the time of reservation.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "tag": "h3",
+       "type": "heading",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa92ac595b49640a4429f0c",
+   "question": "3. When is final payment due?",
+   "category": "booking_payments",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The final payment schedule depends on the booking terms provided by the trekking company.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa92acc95b49640a4429f0d",
+   "question": "4. Can I change my departure date?",
+   "category": "booking_payments",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Date changes may be possible depending on flight, accommodation, guide availability, and applicable booking conditions.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa92ad595b49640a4429f0e",
+   "question": "5. Are there additional costs?",
+   "category": "booking_payments",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Personal expenses, visa fees, insurance, tips, extra accommodation, emergency evacuation, and services not listed as included may incur additional costs.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa92ade95b49640a4429f0f",
+   "question": "1. How do I reach the Everest region?",
+   "category": "transportation_flights",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "You normally fly from Kathmandu to Lukla and begin trekking from Lukla.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa92b4595b49640a4429f10",
+   "question": "2. How long is the Kathmandu–Lukla flight?",
+   "category": "transportation_flights",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The flight is generally around 30–40 minutes, subject to operating conditions.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa92b4f95b49640a4429f11",
+   "question": "3. Are Lukla flights frequently delayed?",
+   "category": "transportation_flights",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Weather and visibility can cause delays or cancellations.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa92b5895b49640a4429f12",
+   "question": "4. What happens if the flight is cancelled?",
+   "category": "transportation_flights",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The trekking company will coordinate available alternatives depending on the situation, which may include rescheduling the flight or adjusting the itinerary.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aa92b6395b49640a4429f13",
+   "question": "5. Is airport pickup included?",
+   "category": "transportation_flights",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Airport pickup is included when specified in the package.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  }
+ ],
+ "metaTitle": "Everest View Trek 7 Days | Short Everest Panorama Trek",
+ "metaDescription": "The 7 day Everest View Trek (Nepal) offers spectacular Himalayan scenery, the chance to experience Sherpa culture, a visit to Namche Bazaar and absolutely stunning views of Mount Everest.",
+ "inclusions": [
+  {
+   "id": "6aa92c9395b49640a4429f14",
+   "heading": "Transportation",
+   "icon": "info",
+   "points": [
+    {
+     "id": "6aa92cfb95b49640a4429f15",
+     "point": "Kathmandu–Lukla–Kathmandu domestic flight tickets"
+    },
+    {
+     "id": "6aa92d0495b49640a4429f16",
+     "point": "Airport transfers in Kathmandu"
+    },
+    {
+     "id": "6aa92d5395b49640a4429f17",
+     "point": "Transportation as mentioned in the itinerary"
+    },
+    {
+     "id": "6aa92d8d95b49640a4429f1a",
+     "point": "Transportation support during the trekking journey"
+    },
+    {
+     "id": "6aa92d9995b49640a4429f1b",
+     "point": "Ground transportation as mentioned in the itinerary"
+    }
+   ]
+  },
+  {
+   "id": "6aa92d5c95b49640a4429f18",
+   "heading": "Accommodation",
+   "icon": "info",
+   "points": [
+    {
+     "id": "6aa92d8595b49640a4429f19",
+     "point": "Hotel accommodation in Kathmandu as per the package"
+    },
+    {
+     "id": "6aa92da495b49640a4429f1c",
+     "point": "Teahouse/lodge accommodation during the trek"
+    },
+    {
+     "id": "6aa92da895b49640a4429f1d",
+     "point": "Twin-sharing rooms during the trekking period"
+    },
+    {
+     "id": "6aa92dad95b49640a4429f1e",
+     "point": "Basic accommodation at selected trekking lodges"
+    },
+    {
+     "id": "6aa92db195b49640a4429f1f",
+     "point": "Accommodation arrangements handled by the trekking team"
+    }
+   ]
+  },
+  {
+   "id": "6aa92dd495b49640a4429f20",
+   "heading": "Meals",
+   "icon": "info",
+   "points": [
+    {
+     "id": "6aa92ddd95b49640a4429f21",
+     "point": "Breakfast, lunch, and dinner during the trek"
+    },
+    {
+     "id": "6aa92de195b49640a4429f22",
+     "point": "Breakfast in Kathmandu as specified"
+    },
+    {
+     "id": "6aa92de595b49640a4429f23",
+     "point": "Freshly prepared meals at trekking lodges"
+    },
+    {
+     "id": "6aa92de895b49640a4429f24",
+     "point": "Vegetarian meal options where available"
+    },
+    {
+     "id": "6aa92deb95b49640a4429f25",
+     "point": "Tea or other standard beverages with meals as available"
+    }
+   ]
+  },
+  {
+   "id": "6aa92e1d95b49640a4429f26",
+   "heading": "Trekking Support",
+   "icon": "info",
+   "points": [
+    {
+     "id": "6aa92e4495b49640a4429f27",
+     "point": "Experienced, licensed English-speaking trekking guide"
+    },
+    {
+     "id": "6aa92e4895b49640a4429f28",
+     "point": "Porter service as per the selected package"
+    },
+    {
+     "id": "6aa92e4b95b49640a4429f29",
+     "point": "Guide and porter accommodation during the trek"
+    },
+    {
+     "id": "6aa92e4e95b49640a4429f2a",
+     "point": "Guide and porter meals during the trekking period"
+    },
+    {
+     "id": "6aa92e4f95b49640a4429f2b",
+     "point": "Trekking staff salary and applicable service arrangements"
+    }
+   ]
+  },
+  {
+   "id": "6aa92e7895b49640a4429f2c",
+   "heading": "Permits & Safety",
+   "icon": "info",
+   "points": [
+    {
+     "id": "6aa92e8695b49640a4429f2d",
+     "point": "Sagarmatha National Park entry permit"
+    },
+    {
+     "id": "6aa92e8a95b49640a4429f2e",
+     "point": "Khumbu Pasang Lhamu Rural Municipality fee"
+    },
+    {
+     "id": "6aa92e8b95b49640a4429f2f",
+     "point": "Required trekking documentation and permits"
+    },
+    {
+     "id": "6aa92e8f95b49640a4429f30",
+     "point": "Basic first-aid support during the trek"
+    },
+    {
+     "id": "6aa92e9195b49640a4429f31",
+     "point": "Emergency assistance and trekking coordination"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2298 @@
+{
+ "savedAt": "2026-11-26T09:05:40.657Z",
+ "overview": {
+  "root": {
+   "type": "root",
+   "format": "",
+   "indent": 0,
+   "version": 1,
+   "children": [
+    {
+     "type": "paragraph",
+     "format": "left",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "mode": "normal",
+       "text": "The ",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": "Upper Mustang Trek",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 1,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": " is a truly unique trek into the former Kingdom of Lo in Nepal. It's a remote Himalayan region which was once the Kingdom of Lo and is renowned for its ancient Tibetan Buddhist culture, its traditional villages and its spectacular desert landscapes. Situated in the rain shadow of the Annapurna and Dhaulagiri ranges right up near the Tibetan border, Upper Mustang is characterised by its vividly coloured eroded cliffs, deep canyons, windswept valleys and ancient cave dwellings. It's known as the 'Forbidden Kingdom' and was closed to foreign visitors until 1992. It remains a restricted trekking area and that's what has allowed it to retain such a distinct cultural heritage and way of life.",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "textStyle": "",
+     "textFormat": 0
+    },
+    {
+     "type": "paragraph",
+     "format": "left",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "mode": "normal",
+       "text": "The trek normally starts with the journey from Kathmandu to Pokhara, then on to Jomsom and a trek to Kagbeni (the gateway to Upper Mustang). You follow the old trade routes through Chele, Syangboche, Ghami and Tsarang to Lo Manthang (the ancient walled capital of the Kingdom of Lo). You can explore the ancient monasteries, the royal palace, the traditional Tibetan style houses and the various other cultural sites around the town including the fabulous caves of Chhoser. You can return either by trek or by jeep depending on your itinerary and road conditions.",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "textStyle": "",
+     "textFormat": 0
+    },
+    {
+     "type": "paragraph",
+     "format": "left",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "mode": "normal",
+       "text": "The ",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": "11 day Upper Mustang trek is a truly unique experience in terms of the",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 1,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": " Himalayan scenery, the cultural aspect and the historical aspect. Spring (March to May) and autumn (September to November) are the popular trekking seasons, although given its position in the rain shadow of the Himalayas it is also a viable option during the Nepal monsoon. A Restricted Area Permit (RAP) is required and trekkers must of course abide by all the relevant rules and regulations. This includes trekking through an approved trekking agency with a licensed guide. If you're looking at the ",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": "Upper Mustang trek cost, the Upper Mustang trek itinerary, the Upper Mustang trek permits, the difficulty of the trek or the best time to go, this is a trek with Nature Heaven Treks & Expedition that will give you a real taste of one of the most unique Himalayan destinations in Nepal",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 1,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": ".",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "textStyle": "",
+     "textFormat": 0
+    }
+   ],
+   "direction": null
+  }
+ },
+ "tripInfoSections": [
+  {
+   "id": "6a50b32953437eb17ff304ed",
+   "title": "Arrival in Nepal",
+   "icon": "info",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Your Upper Mustang Trek begins with your arrival in Kathmandu, the bustling capital of Nepal and the gateway to the Himalayas. Most international travelers land at Tribhuvan International Airport.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Upon arrival, our team will warmly welcome you and assist with airport transfers, trek documentation, and final preparations. Because of the special permit required for this restricted region, we recommend arriving at least two days before departure to allow time for permit processing, rest, and a thorough pre-trek briefing.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6a50b34153437eb17ff304ee",
+   "title": "Accommodation in Kathmandu and Pokhara",
+   "icon": "info",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Before and after your trek, you will stay in comfortable hotels in Kathmandu and Pokhara. In Kathmandu, most trekkers stay in Thamel, the lively tourist hub; in Pokhara, the Lakeside area beside Phewa Lake offers a relaxed setting with beautiful mountain reflections. During the trek itself, accommodation is in simple teahouses and guesthouses, with the most comfortable lodges found in Jomsom, Kagbeni, and Lo Manthang.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6a50b35753437eb17ff304ef",
+   "title": "History of the Kingdom of Lo",
+   "icon": "info",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Upper Mustang, historically known as the Kingdom of Lo, was an independent kingdom closely tied to Tibet for centuries, founded in the late 14th century by Ame Pal, who built the walled capital of Lo Manthang. The kingdom thrived as a key staging point on the salt-trading route between Tibet and the lowlands of Nepal, and its royal lineage continued in a largely ceremonial role until Nepal’s federal republic was established in 2008.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Closed to foreign visitors until 1992, Upper Mustang remains a restricted area today, a policy that has helped preserve its ancient Tibetan Buddhist culture, architecture, and traditions in a way rarely seen elsewhere in the Himalaya. Still visited by only a few hundred trekkers each year, the region offers an exceptionally authentic glimpse into a living Tibetan Buddhist kingdom.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6a50b37153437eb17ff304f0",
+   "title": "Geography of the Upper Mustang Region",
+   "icon": "info",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Upper Mustang lies in the rain shadow of the Annapurna and Dhaulagiri ranges, bordering the Tibetan plateau to the north. The landscape is a high-altitude desert of eroded cliffs, deep canyons, colorful rock formations, and ancient cave dwellings, in stark contrast to the greener valleys found elsewhere in Nepal.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Major Geographical Highlights",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 1,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 1
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Lo Manthang – 3,840 meters, the walled capital of the former Kingdom of Lo.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Charang La and Nyi La passes – among the trek’s highest crossings, at 3,870m and 4,010m respectively.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Chhoser Sky Caves – ancient cliffside caves north of Lo Manthang, some believed to be over 2,000 years old.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Ghami Mani Wall – the longest prayer wall in the Mustang region, carved with centuries-old Buddhist mantras.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Kali Gandaki Gorge – one of the deepest river gorges on Earth, forming the southern approach to Upper Mustang.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6a50b38753437eb17ff304f1",
+   "title": "Lo Manthang and Its Monasteries",
+   "icon": "info",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Lo Manthang, enclosed within ancient mud walls, is home to the former royal palace and three of the region’s most important monasteries: Jampa Lhakhang, one of the oldest in Mustang; Thubchen Gompa, an impressive assembly hall with striking murals; and Chode Gompa, the city’s main monastery. The city also hosts the annual Tiji Festival, a colorful three-day celebration of masked dances performed by monks symbolizing the victory of good over evil.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6a50b39b53437eb17ff304f2",
+   "title": "Why Are Guides Essential for the Upper Mustang Trek?",
+   "icon": "info",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "A licensed guide is a legal requirement for trekking in this restricted region, and is essential for permits, navigation, and cultural interpretation.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Permit and Checkpost Management – guides handle the Restricted Area Permit and checkpost formalities along the route.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Route Navigation – guides know the network of trails, passes, and jeep roads through this remote high-desert terrain.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Cultural Insights – learn about the Tibetan Buddhist traditions, monasteries, and history of the Kingdom of Lo.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Altitude Monitoring – they monitor your health on the higher passes and around Lo Manthang.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Logistical Management – guides handle accommodation, transport, and daily operations throughout the trek.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6a50b3b453437eb17ff304f3",
+   "title": "Food & Beverages on the Trek",
+   "icon": "info",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Teahouses throughout Upper Mustang serve a mix of Nepali, Tibetan, and simple international dishes, with the variety generally narrowing in the more remote villages north of Chele.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Popular Food Options",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 1,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 1
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Dal Bhat, the most common and recommended trekking meal",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Tibetan bread, momos, and noodle soups (thukpa)",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Potatoes, eggs, and seasonal vegetables",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Tea, coffee, and butter tea in the Tibetan style",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Safe drinking water is available via boiled, filtered, or purified sources throughout the trek, supported by purification tablets.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6a50b3c853437eb17ff304f4",
+   "title": "Health & Risk Prevention",
+   "icon": "info",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The cumulative effect of several days above 3,500m, combined with the high passes en route to Lo Manthang, can cause mild altitude symptoms.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Common Symptoms of AMS",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 1,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 1
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Headache",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Nausea",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Fatigue",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Dizziness",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Loss of appetite",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "A gradual ascent profile, proper hydration, and the rest day in Lo Manthang help reduce these risks.Although altitudes on this trek are more moderate than on high-pass treks elsewhere in Nepal, ",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6a50b3f153437eb17ff304f5",
+   "title": "Weather & Climate",
+   "icon": "info",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Spring (March-May) and Autumn (September-November)",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 1,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 1
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Clear mountain views",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Comfortable daytime temperatures",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      The most popular seasons for this trek",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Monsoon (June-August)",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 1,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 1
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Upper Mustang lies in a rain shadow, so it stays largely dry even during monsoon",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      A good alternative when other Nepal trekking regions are clouded over",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Winter (December-February)",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 1,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 1
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Cold, with strong winds, especially in the afternoons",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Some high passes may be affected by snow",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6a50b40753437eb17ff304f6",
+   "title": "Permit Rules & Fees",
+   "icon": "info",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Trekkers require a Restricted Area Permit (USD 500 per person for the first 10 days, with an additional daily fee for extensions), an Annapurna Conservation Area Project (ACAP) permit, and a TIMS card. The Restricted Area Permit can only be obtained through a registered trekking agency, requires a minimum of two trekkers per group, and must be accompanied by a licensed guide at all times.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6a50b41a53437eb17ff304f7",
+   "title": "Essential Gear",
+   "icon": "info",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Sturdy, well broken-in trekking boots suited to dry, rocky, and sometimes windy trails",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Warm jacket, fleece, and thermal layers for cold mornings and evenings",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      A strong windproof jacket and a dust mask or buff, as Upper Mustang is notably dry and windy",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      Sunglasses, sunscreen, and a wide-brimmed hat for the exposed, high-altitude desert terrain",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "•      A lightweight down jacket for the cooler evenings in Lo Manthang",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6a50b42853437eb17ff304f8",
+   "title": "Physical Preparation",
+   "icon": "info",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The Upper Mustang Trek is rated moderate, with several consecutive days of walking at altitudes between 3,000m and 4,000m. Regular cardiovascular training and hiking practice for several weeks before departure will help you enjoy the trek comfortably.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  }
+ ],
+ "faqs": [
+  {
+   "id": "6a50b44353437eb17ff304f9",
+   "question": "Where is Upper Mustang located?",
+   "category": "general",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "In the Mustang district of north-central Nepal, bordering Tibet, north of Kagbeni and the Annapurna Conservation Area.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a50b45653437eb17ff304fa",
+   "question": "What is the highest point of the trek?",
+   "category": "general",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The Nyi La pass at 4,010 meters, en route from Syangboche to Ghami.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a50b46a53437eb17ff304fb",
+   "question": "What makes Upper Mustang different from other treks in Nepal?",
+   "category": "general",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "It is a restricted area requiring a special permit, with a distinct high-desert landscape and a deeply preserved Tibetan Buddhist culture rarely found elsewhere in the Himalaya.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a50b48153437eb17ff304fc",
+   "question": "Can the itinerary be customized?",
+   "category": "general",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, the itinerary can be extended to 13-14 days to allow a full walking return via the eastern route, or shortened with more jeep support.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a50b49b53437eb17ff304fd",
+   "question": "Is the Upper Mustang Trek suitable for beginners?",
+   "category": "prep_fitness",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, fit beginners can complete it, though it is rated moderate due to altitude and several consecutive long trekking days.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a50b4b553437eb17ff304fe",
+   "question": "How many hours will I walk each day?",
+   "category": "prep_fitness",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Most days involve 4-7 hours of walking, with the day from Chele to Syangboche being the longest.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a50b4ce53437eb17ff304ff",
+   "question": "How long should I train before the trek?",
+   "category": "general",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Most trekkers benefit from 4-8 weeks of regular cardiovascular and strength training before departure.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a50b4e153437eb17ff30500",
+   "question": "Do I need a special permit for Upper Mustang?",
+   "category": "permits",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, a Restricted Area Permit (USD 500 for the first 10 days), an ACAP permit, and a TIMS card are all required and arranged by our team.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a50b50253437eb17ff30501",
+   "question": "Is a guide mandatory for this trek?",
+   "category": "permits",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, a licensed guide is a legal requirement for all trekkers entering the Upper Mustang restricted area.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a50b51853437eb17ff30502",
+   "question": "Do I need travel insurance?",
+   "category": "permits",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, comprehensive insurance covering high-altitude trekking and emergency helicopter evacuation is strongly recommended.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a50b53253437eb17ff30503",
+   "question": "Do I need a visa to visit Nepal?",
+   "category": "permits",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, most travelers can obtain a tourist visa on arrival at Tribhuvan International Airport.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a50b8df53437eb17ff30504",
+   "question": "Where will I stay during the trek?",
+   "category": "accommodation_facilities",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "In simple teahouses and guesthouses throughout the route, on a twin-sharing basis.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a50b8f853437eb17ff30505",
+   "question": "Are meals included during the trek?",
+   "category": "accommodation_facilities",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, breakfast, lunch, and dinner are included on all trekking days.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a50b90953437eb17ff30506",
+   "question": "Are international flights included?",
+   "category": "accommodation_facilities",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "No, international airfare to and from Nepal is not included.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a50b92753437eb17ff30507",
+   "question": "Is the Upper Mustang Trek safe?",
+   "category": "health_safety",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, with proper preparation, acclimatization, and an experienced guide, the trek is generally safe.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a50b93c53437eb17ff30508",
+   "question": "What is the biggest health risk on this trek?",
+   "category": "general",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Mild altitude effects around the higher passes and Lo Manthang, along with strong wind and dust exposure.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a50b94d53437eb17ff30509",
+   "question": "What should I do if I feel altitude symptoms?",
+   "category": "general",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Inform your guide immediately, rest, and descend if symptoms do not improve.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a50b95953437eb17ff3050a",
+   "question": "How do I book this trek?",
+   "category": "booking_payments",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "You can confirm your booking by filling out the booking form and paying the required advance deposit.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a50b96153437eb17ff3050b",
+   "question": "What payment methods are accepted?",
+   "category": "booking_payments",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "We accept bank transfer, online payment, and other secure payment options arranged during booking.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a50b98c53437eb17ff3050c",
+   "question": "Can I cancel or change my booking?",
+   "category": "general",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, but cancellation and date-change policies depend on the notice period and company terms.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  }
+ ],
+ "metaTitle": "Upper Mustang Trek – 13 Days | Nepal Restricted Area Trek",
+ "metaDescription": "Explore the Upper Mustang Trek 13 days, with the opportunity to discover ancient Tibetan villages, Lo Manthang, the dramatic desert landscapes, the Buddhist monasteries and the Himalayan culture.",
+ "inclusions": [
+  {
+   "id": "6a50af2a53437eb17ff304b9",
+   "heading": "Transportation",
+   "icon": "transport",
+   "points": [
+    {
+     "id": "6a50af3953437eb17ff304ba",
+     "point": "  Private vehicle transfer from Kathmandu to Pokhara and back (or domestic flight as preferred)"
+    },
+    {
+     "id": "6a50af4a53437eb17ff304bb",
+     "point": "Pokhara to Jomsom and Jomsom to Pokhara flights"
+    },
+    {
+     "id": "6a50af5353437eb17ff304bc",
+     "point": "  Private jeep transfer from Lo Manthang back to Jomsom"
+    },
+    {
+     "id": "6a50af5e53437eb17ff304bd",
+     "point": "Private airport pick-up and drop-off service in Kathmandu"
+    }
+   ]
+  },
+  {
+   "id": "6a50af7353437eb17ff304be",
+   "heading": "Accommodations",
+   "icon": "accommodation",
+   "points": [
+    {
+     "id": "6a50af7e53437eb17ff304bf",
+     "point": "Teahouse and guesthouse accommodation throughout the trek (twin-sharing)"
+    },
+    {
+     "id": "6a50af8e53437eb17ff304c0",
+     "point": "2 night’s hotel accommodation in Pokhara on a bed-and-breakfast basis"
+    },
+    {
+     "id": "6a50af9953437eb17ff304c1",
+     "point": "  2 night’s hotel accommodation in Kathmandu on a bed-and-breakfast basis (after the trek)"
+    }
+   ]
+  },
+  {
+   "id": "6a50afa853437eb17ff304c2",
+   "heading": "Food & Drinks",
+   "icon": "food",
+   "points": [
+    {
+     "id": "6a50afb353437eb17ff304c3",
+     "point": "Full-board meals (breakfast, lunch, and dinner) during the trek"
+    },
+    {
+     "id": "6a50afbc53437eb17ff304c4",
+     "point": "Daily seasonal fresh fruits where available"
+    },
+    {
+     "id": "6a50afc953437eb17ff304c5",
+     "point": " Water purification tablets for safe drinking water"
+    },
+    {
+     "id": "6a50afd453437eb17ff304c6",
+     "point": "Welcome and farewell dinners in Kathmandu"
+    }
+   ]
+  },
+  {
+   "id": "6a50afeb53437eb17ff304c7",
+   "heading": "Guide & Porter",
+   "icon": "guide",
+   "points": [
+    {
+     "id": "6a50aff653437eb17ff304c8",
+     "point": "   Licensed, experienced, English-speaking trekking guide (mandatory for this restricted area)"
+    },
+    {
+     "id": "6a50afff53437eb17ff304c9",
+     "point": "1 assistant guide for groups above 8 trekkers"
+    },
+    {
+     "id": "6a50b00f53437eb17ff304ca",
+     "point": " Porter service (1 porter for every 2 trekkers, carrying up to 18kg total)"
+    }
+   ]
+  },
+  {
+   "id": "6a50b01753437eb17ff304cb",
+   "heading": "Permits & Fees",
+   "icon": "permits",
+   "points": [
+    {
+     "id": "6a50b02653437eb17ff304cc",
+     "point": "  Upper Mustang Restricted Area Permit (USD 50 per person per day in the restricted area, the rate since November 2025)"
+    },
+    {
+     "id": "6a50b03453437eb17ff304cd",
+     "point": "Annapurna Conservation Area Project (ACAP) entry permit"
+    },
+    {
+     "id": "6a50b03b53437eb17ff304ce",
+     "point": "Trekkers’ Information Management System (TIMS) card"
+    },
+    {
+     "id": "6a50b04353437eb17ff304cf",
+     "point": " All applicable local and government taxes"
+    }
+   ]
+  },
+  {
+   "id": "6a50b05153437eb17ff304d0",
+   "heading": "Other Service Inclusions",
+   "icon": "info",
+   "points": [
+    {
+     "id": "6a50b05853437eb17ff304d1",
+     "point": "Basic medical kit and oxygen saturation (oximeter) monitoring"
+    },
+    {
+     "id": "6a50b06b53437eb17ff304d2",
+     "point": "Assistance with emergency rescue coordination (covered by your travel insurance)"
+    },
+    {
+     "id": "6a50b07453437eb17ff304d3",
+     "point": "Company T-shirt and cap"
+    },
+    {
+     "id": "6a50b07f53437eb17ff304d4",
+     "point": "Trek completion certificate"
+    },
+    {
+     "id": "6a50b08a53437eb17ff304d5",
+     "point": "Sleeping bag and down jacket (on a per-trekker basis if needed)"
+    },
+    {
+     "id": "6a50b09653437eb17ff304d6",
+     "point": "Free luggage storage at our Kathmandu office during the trek"
+    }
+   ]
+  }
+ ]
+}

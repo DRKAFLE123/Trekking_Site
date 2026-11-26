@@ -1,0 +1,764 @@
+{
+ "savedAt": "2026-11-26T09:07:11.262Z",
+ "overview": {
+  "root": {
+   "type": "root",
+   "format": "",
+   "indent": 0,
+   "version": 1,
+   "children": [
+    {
+     "type": "paragraph",
+     "format": "left",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "mode": "normal",
+       "text": "The ",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": "Everest Base Camp helicopter tour is a very",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 1,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": " scenic one day Himalayan experience which allows you to see the region without having to do a multi day trek. You depart from Kathmandu in the early morning and the helicopter heads out towards the Khumbu Valley providing absolutely stunning aerial views of the Himalayas (Everest, Lhotse, Nuptse, Ama Dablam and the glaciers etc). Depending on the weather and the flight plan there may be a very brief stop at Lukla for refuelling before continuing on to the Everest region.",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "textStyle": "",
+     "textFormat": 0
+    },
+    {
+     "type": "paragraph",
+     "format": "left",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "mode": "normal",
+       "text": "A major feature of the tour is the flight over ",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": "Everest Base Camp, the Khumbu Glacier and the Khumbu Icefall",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 1,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": " with the possibility of landing at ",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": "Kala Patthar (5,545m) for some spectacular",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 1,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": " views of Mount Everest. Given the altitude, landing time at Kala Patthar is invariably very limited and will be at the discretion of the operators and the weather. The tour may also include a stop for breakfast at Hotel Everest View in Syangboche, allowing you to take in the Himalayan views prior to flying back to Kathmandu.",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "textStyle": "",
+     "textFormat": 0
+    },
+    {
+     "type": "paragraph",
+     "format": "left",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "mode": "normal",
+       "text": "This is the ideal tour for those with limited time, families and people who just want to see the Everest region without having to do any trekking at all. It's available as either a shared group flight or a private charter (subject to availability, of course, as with all flights - availability and weather permitting). Spring and autumn are generally the best times for visibility but flights can be operated at other times of year if the conditions are right. It's a fantastic way to see the Himalayas with spectacular mountain views and access to some of the most iconic viewpoints in the region. A one day Everest Base Camp helicopter tour.",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "textStyle": "",
+     "textFormat": 0
+    },
+    {
+     "type": "paragraph",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [],
+     "direction": null,
+     "textStyle": "",
+     "textFormat": 0
+    }
+   ],
+   "direction": null
+  }
+ },
+ "tripInfoSections": [],
+ "faqs": [
+  {
+   "id": "6a4b562808c9a1d9c1ba9811",
+   "question": "How long does the tour take in total?",
+   "category": "general",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Approximately 4-5 hours from hotel pick-up to hotel drop-off, with actual flight time of around 1.5-2 hours.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a4b564208c9a1d9c1ba9812",
+   "question": "Do we land at Everest Base Camp itself?",
+   "category": "general",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Generally no, as there is usually no dedicated helipad there outside of the spring climbing season; instead, the helicopter flies directly over Everest Base Camp and lands at the nearby Kala Patthar viewpoint.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a4b565d08c9a1d9c1ba9813",
+   "question": "What is the highest point reached on this tour?",
+   "category": "general",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Kala Patthar, at approximately 5,545 meters, offers one of the closest and most dramatic views of Mount Everest available anywhere in the region.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a4b567508c9a1d9c1ba9814",
+   "question": "Is breakfast included?",
+   "category": "general",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, a breakfast stop at Hotel Everest View in Syangboche is included in the standard package.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a4b568608c9a1d9c1ba9815",
+   "question": "Is this tour suitable for someone with no trekking experience?",
+   "category": "health_safety",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, this tour is designed for travelers of all fitness levels and does not require any trekking experience or training.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a4b56a608c9a1d9c1ba9816",
+   "question": "Is it safe to land at such high altitude for a short time?",
+   "category": "health_safety",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, for the vast majority of visitors, the brief time spent on the ground at Kala Patthar poses minimal risk; pilots and ground staff are trained to manage the group’s time at altitude safely.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a4b56c008c9a1d9c1ba9817",
+   "question": "Can children or older travelers join this tour?",
+   "category": "health_safety",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, this tour is suitable for a wide range of ages, though we recommend informing us of any specific health concerns when booking.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": true
+  },
+  {
+   "id": "6a4b56d308c9a1d9c1ba9818",
+   "question": "Do I need travel insurance for this tour?",
+   "category": "general",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, we strongly recommend insurance covering high-altitude activity up to at least 5,545 meters and emergency evacuation.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a4b56e708c9a1d9c1ba9819",
+   "question": "What happens if the weather is bad on my scheduled day?",
+   "category": "weather_seasons",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The flight will be rescheduled to the next available weather window; we recommend keeping a flexible day or two in your travel plans to accommodate this possibility.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a4b56ff08c9a1d9c1ba981a",
+   "question": "What is the best season for this tour?",
+   "category": "weather_seasons",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Spring (March-May) and autumn (September-November) offer the clearest skies and most reliable flying conditions.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a4b571708c9a1d9c1ba981b",
+   "question": "Can the flight be delayed or cancelled at short notice?",
+   "category": "weather_seasons",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, mountain flying decisions are made based on real-time weather and visibility, sometimes on the morning of the flight itself, in the interest of passenger safety.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a4b574d08c9a1d9c1ba981c",
+   "question": "Can I book this as a private helicopter charter?",
+   "category": "booking_payments",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, private charters are available for those seeking full flexibility over timing and route, or for special occasions.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a4b576108c9a1d9c1ba981d",
+   "question": "How many people can join a shared group flight?",
+   "category": "booking_payments",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Group sizes vary, though due to weight restrictions at extreme altitude, passengers may be shuttled to and from Kala Patthar in smaller batches of 2-3 at a time.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a4b577b08c9a1d9c1ba981e",
+   "question": "How far in advance should I book?",
+   "category": "booking_payments",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "We recommend booking at least a few weeks in advance, particularly during the busy spring and autumn seasons, as helicopter availability is limited.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6a4b579108c9a1d9c1ba981f",
+   "question": "Can I combine this tour with other activities in Nepal?",
+   "category": "booking_payments",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, this tour is often combined with a Kathmandu sightseeing tour, a shorter trek, or as part of a longer Nepal itinerary.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  }
+ ],
+ "metaTitle": "Everest Base Camp Helicopter Tour – 1 Day | Nepal",
+ "metaDescription": "A 1 day Everest Base Camp helicopter tour with spectacular views of Mount Everest, the Himalayas, the glaciers and a scenic landing at Kala Patthar.",
+ "inclusions": [
+  {
+   "id": "6a4b53a008c9a1d9c1ba97f6",
+   "heading": "Transportation",
+   "icon": "transport",
+   "points": [
+    {
+     "id": "6a4b53bb08c9a1d9c1ba97f7",
+     "point": "Private hotel pick-up and drop-off in Kathmandu"
+    },
+    {
+     "id": "6a4b53d208c9a1d9c1ba97f8",
+     "point": "Round-trip helicopter flight from Kathmandu to the Everest region and back, including refueling stops at Lukla"
+    }
+   ]
+  },
+  {
+   "id": "6a4b53e508c9a1d9c1ba97f9",
+   "heading": "Permits & Fees",
+   "icon": "permits",
+   "points": [
+    {
+     "id": "6a4b542b08c9a1d9c1ba97fa",
+     "point": " Sagarmatha National Park entry permit"
+    },
+    {
+     "id": "6a4b543908c9a1d9c1ba97fb",
+     "point": "All applicable local and government taxes"
+    }
+   ]
+  },
+  {
+   "id": "6a4b544208c9a1d9c1ba97fc",
+   "heading": "Food & Drinks",
+   "icon": "food",
+   "points": [
+    {
+     "id": "6a4b544c08c9a1d9c1ba97fd",
+     "point": "Breakfast at Hotel Everest View"
+    },
+    {
+     "id": "6a4b545508c9a1d9c1ba97fe",
+     "point": "Lunch at Kathmandu Thamel"
+    }
+   ]
+  },
+  {
+   "id": "6a4b546708c9a1d9c1ba97ff",
+   "heading": "Other Info",
+   "icon": "info",
+   "points": [
+    {
+     "id": "6a4b547608c9a1d9c1ba9800",
+     "point": "Experienced, high-altitude trained helicopter pilot"
+    },
+    {
+     "id": "6a4b548508c9a1d9c1ba9801",
+     "point": " Pre-flight safety briefing"
+    },
+    {
+     "id": "6a4b548c08c9a1d9c1ba9802",
+     "point": "First-aid medical kit on board"
+    }
+   ]
+  }
+ ]
+}

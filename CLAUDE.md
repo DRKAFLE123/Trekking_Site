@@ -178,6 +178,16 @@ Targets: 100–300 real Google clicks/month by end of Nov 2026, 1,000–2,000 by
       Langtang 9-day Day 3 title empty, 13-day still starts at Syabrubesi; Poon Hill inclusions "8 nights"; Dole 4,038 vs 4,200m;
       Kala Patthar 5,545 vs 5,555m; ABC short US$666 vs Poon Hill US$1,066; AC Tilicho 16d cheaper than AC 14d;
       media #891 and #923 are AI images with wrong facts (do not use); blog categories messy (Travel info/trek/Blog).
+- [x] 26 Nov trip page upgrades LIVE (CMS only, no code): EBC 1, ABC 3, Mardi 11, Manaslu 2, Gokyo 12, Everest View 38,
+      Langtang 6, Upper Mustang 29, EBC heli 24, Kailash 16. Each: new meta description, overview with internal links,
+      "Cost and what's included" panel (with the "room in the price" line), best time/altitude panel, 15-20 FAQs
+      (booking facts + private/group), generic Arrival/Kathmandu/Currency/Visa panels removed. Langtang transport
+      inclusion -> Thulo Syabru. Kailash has a dated route-status panel (Rasuwagadhi-Kerung closed since 26 Aug 2026).
+      Tool: `SPEC=scripts/.out/trip-specs/<slug>.json [DRY=1] node --env-file=.env scripts/.out/trek-upgrade.mjs`
+      (copies of specs in seo-plan/trip-upgrades/specs/; old fields in seo-plan/trip-upgrades/backup/).
+      Verified: 10/10 pages show new content, head 29/29 unchanged, 196/196 sitemap URLs 200. Skipped Poon Hill 15
+      (itinerary unconfirmed). Not done: image alts (look at photos first), FAQPage schema on trek pages (none exists),
+      links to December posts once live, update the Kailash status when the border reopens.
 - [ ] A6 Client stops self-clicking
 - [~] B Month 1 posts. Post 1 "Mardi Himal Trek Difficulty" is CMS draft **id 90** (30 Oct), waiting for Aryan to
       review/publish in the admin. Converter: `scripts/.out/md-to-draft.ts` (FILE=<md> DRY=1 → then without DRY). Source file:
