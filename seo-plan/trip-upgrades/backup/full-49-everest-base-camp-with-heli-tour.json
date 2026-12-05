@@ -1,0 +1,2612 @@
+{
+ "id": 49,
+ "title": "Everest Base Camp with Heli Tour -1 Days",
+ "slug": "everest-base-camp-with-heli-tour",
+ "region": 1,
+ "difficulty": "moderate",
+ "price": 1200,
+ "discountedPrice": null,
+ "duration": 1,
+ "maxAltitude": 5364,
+ "groupSize": 12,
+ "startPoint": "Kathmandu",
+ "endPoint": "Kathmandu",
+ "bestSeason": "Feb, Mar, Apri, May, June, Sep, Oct, Nov & Dec",
+ "accommodationType": "Hotel/Lodge/ Tea House during the trek",
+ "mealsIncluded": "All full-board meals (Breakfast, Lunch & Dinner) during the trek",
+ "isBestSeller": false,
+ "highlights": [
+  {
+   "id": "6ae983e892cb4c872cd3a8f0",
+   "highlight": "Experience the majestic Everest region on a spectacular one-day helicopter journey from Kathmandu."
+  },
+  {
+   "id": "6ae983e892cb4c872cd3a8f1",
+   "highlight": "Fly over the legendary Khumbu Valley, Lukla, Namche Bazaar, Tengboche, and surrounding Himalayan landscapes."
+  },
+  {
+   "id": "6ae983e892cb4c872cd3a8f2",
+   "highlight": "Enjoy breathtaking aerial views of Mount Everest, Lhotse, Nuptse, Ama Dablam, Pumori, and other Himalayan peaks."
+  },
+  {
+   "id": "6ae983e892cb4c872cd3a8f3",
+   "highlight": "Experience a high-altitude landing at Kala Patthar, subject to weather, operational conditions, and applicable regulations."
+  },
+  {
+   "id": "6ae983e892cb4c872cd3a8f4",
+   "highlight": "See Everest Base Camp and the Khumbu Glacier from an unforgettable aerial perspective."
+  },
+  {
+   "id": "6ae983e892cb4c872cd3a8f5",
+   "highlight": "Enjoy breakfast at the renowned Hotel Everest View in Syangboche with panoramic Himalayan views."
+  },
+  {
+   "id": "6ae983e892cb4c872cd3a8f6",
+   "highlight": "Experience the dramatic landscape of the Khumbu region without undertaking a multi-day trek."
+  },
+  {
+   "id": "6ae983e892cb4c872cd3a8f7",
+   "highlight": "Capture spectacular photographs of Everest, glaciers, Sherpa settlements, and Himalayan valleys from the helicopter."
+  },
+  {
+   "id": "6ae983e892cb4c872cd3a8f8",
+   "highlight": "Complete the Everest experience in a single day with an early-morning departure and return to Kathmandu."
+  },
+  {
+   "id": "6ae983e892cb4c872cd3a8f9",
+   "highlight": "Enjoy a comfortable and time-efficient alternative to the traditional Everest Base Camp trekking journey."
+  }
+ ],
+ "overview": {
+  "root": {
+   "type": "root",
+   "format": "",
+   "indent": 0,
+   "version": 1,
+   "children": [
+    {
+     "type": "paragraph",
+     "format": "left",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "mode": "normal",
+       "text": "The ",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": "Everest Base Camp Helicopter Tour (1 Day) is an absolutely fantastic way",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 1,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": " to experience Everest and the Khumbu region without having to do a multi-day trek. You start and finish in Kathmandu and the flight takes you over the hills, valleys, rivers, traditional Sherpa villages and some of the highest mountains on the planet. The flight generally heads towards Lukla and then through the Khumbu Valley with views of Namche Bazaar, Tengboche, the Khumbu Glacier, Everest and all the other Himalayan peaks.",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "textStyle": "",
+     "textFormat": 0
+    },
+    {
+     "type": "paragraph",
+     "format": "left",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "mode": "normal",
+       "text": "The real highlight is the flight down to ",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": "Everest Base Camp (5,364 m) and up to Kala Patthar (5,545 m) which gives you absolutely superb",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 1,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": " views of Everest, Lhotse, Nuptse, Pumori and the Khumbu Icefall. Depending on the weather, landing conditions, aviation regulations and the helicopter operator's own arrangements, a very short landing at Kala Patthar may be possible, whereas a landing at Everest Base Camp is generally not. The flight may also include a stop for breakfast at or near the Hotel Everest View in the Syangboche area, again subject to the flight schedule and package.",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "textStyle": "",
+     "textFormat": 0
+    },
+    {
+     "type": "paragraph",
+     "format": "left",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "mode": "normal",
+       "text": "This is the ",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": "Everest helicopter tour from Kathmandu. It'",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 1,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": "s ideal for people with very limited time, for photographers and for anyone who just wants to get an amazing aerial view of the Himalayas. It gives you the mountain scenery, the high altitude and access to the Everest region all in one day. The flight time, landing points and itinerary are all subject to change depending on the weather and operational circumstances. Nature Heaven Treks & Expedition can arrange the helicopter tour and associated travel, with due regard to high altitude exposure and passenger safety.",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "textStyle": "",
+     "textFormat": 0
+    }
+   ],
+   "direction": null
+  }
+ },
+ "flightInfoTitle": "Kathmandu Flight Information",
+ "flightInfo": {
+  "root": {
+   "type": "root",
+   "format": "",
+   "indent": 0,
+   "version": 1,
+   "children": [
+    {
+     "tag": "h3",
+     "type": "heading",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "mode": "normal",
+       "text": "Kathmandu to Everest Region Helicopter Flight",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      }
+     ],
+     "direction": null
+    },
+    {
+     "type": "paragraph",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "mode": "normal",
+       "text": "The tour begins with an early-morning pickup from your hotel in Kathmandu. You will be transferred to the domestic terminal of Tribhuvan International Airport for check-in and flight preparation.",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "textStyle": "",
+     "textFormat": 0
+    },
+    {
+     "type": "paragraph",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "mode": "normal",
+       "text": "Before departure, your guide or representative will provide a brief explanation of the day's flight schedule, safety procedures, landing arrangements, weather conditions, and expected stops.",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "textStyle": "",
+     "textFormat": 0
+    },
+    {
+     "type": "paragraph",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "mode": "normal",
+       "text": "The helicopter then flies east toward the Everest region, generally passing over the foothills and following the route toward Lukla. The flight provides spectacular views as the landscape changes from Kathmandu's surrounding hills to deep valleys and high Himalayan terrain.",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "textStyle": "",
+     "textFormat": 0
+    },
+    {
+     "type": "paragraph",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "mode": "normal",
+       "text": "A short refueling or operational stop at Lukla may be required depending on the aircraft, passenger load, fuel requirements, and prevailing aviation arrangements.",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "textStyle": "",
+     "textFormat": 0
+    },
+    {
+     "tag": "h3",
+     "type": "heading",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "mode": "normal",
+       "text": "Important Flight Note",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      }
+     ],
+     "direction": null
+    },
+    {
+     "type": "paragraph",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "mode": "normal",
+       "text": "Helicopter operations in the Everest region are highly dependent on ",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": "weather, visibility, wind, air traffic, airport conditions, and applicable aviation regulations",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 1,
+       "version": 1
+      },
+      {
+       "mode": "normal",
+       "text": ". Landing arrangements may change on the day of the tour for safety and operational reasons.",
+       "type": "text",
+       "style": "",
+       "detail": 0,
+       "format": 0,
+       "version": 1
+      }
+     ],
+     "direction": null,
+     "textStyle": "",
+     "textFormat": 0
+    }
+   ],
+   "direction": null
+  }
+ },
+ "briefingInfo": null,
+ "heroImage": null,
+ "mapImage": null,
+ "gallery": [],
+ "youtubeVideoId": null,
+ "dayByDayItinerary": [
+  {
+   "id": "6aaa59da454648c4bd2d0db6",
+   "day": 1,
+   "title": "Everest Base Camp Helicopter Tour – Kathmandu to Everest Region and Return",
+   "location": null,
+   "distance": null,
+   "altitude": null,
+   "trekDuration": null,
+   "flightHours": null,
+   "accommodation": null,
+   "meals": null,
+   "description": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Today, you will experience the breathtaking beauty of the ",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        },
+        {
+         "mode": "normal",
+         "text": "Everest region from the air",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 1,
+         "version": 1
+        },
+        {
+         "mode": "normal",
+         "text": " on an unforgettable helicopter tour from Kathmandu. ",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        },
+        {
+         "mode": "normal",
+         "text": "Nature Heaven Trek",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 1,
+         "version": 1
+        },
+        {
+         "mode": "normal",
+         "text": " will assist you with the arrangements and ensure you are ready for this exciting Himalayan experience.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "After an early morning departure from Kathmandu, fly toward the Everest region while enjoying spectacular aerial views of the Himalayan mountains, deep valleys, glaciers, and rugged landscapes. As you approach the Everest area, the scenery becomes increasingly impressive, with towering peaks rising dramatically around you.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Depending on weather and flight conditions, the tour may include a landing in the Everest region, allowing you to experience the high-altitude surroundings and enjoy incredible views of ",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        },
+        {
+         "mode": "normal",
+         "text": "Mount Everest, Lhotse, Nuptse, Ama Dablam",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 1,
+         "version": 1
+        },
+        {
+         "mode": "normal",
+         "text": ", and other Himalayan peaks. Take time to capture photographs and appreciate the extraordinary mountain scenery before continuing the flight.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The helicopter journey offers a unique opportunity to experience the Everest region without undertaking a long trek. It is an excellent way to witness the world’s highest mountain and the surrounding Himalayan landscape in a short and comfortable adventure.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "After exploring the Everest region from the air, fly back to ",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        },
+        {
+         "mode": "normal",
+         "text": "Kathmandu",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 1,
+         "version": 1
+        },
+        {
+         "mode": "normal",
+         "text": ". Upon arrival, transfer to your hotel and enjoy the rest of the day at your leisure.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "media": []
+  }
+ ],
+ "inclusions": [
+  {
+   "id": "6aaa5a73454648c4bd2d0db7",
+   "heading": "Transportation",
+   "icon": "transport",
+   "points": [
+    {
+     "id": "6aaa5a83454648c4bd2d0db8",
+     "point": "Hotel pickup and drop-off within Kathmandu Valley"
+    },
+    {
+     "id": "6aaa5a86454648c4bd2d0db9",
+     "point": "Airport transfer to and from Tribhuvan International Airport"
+    },
+    {
+     "id": "6aaa5a88454648c4bd2d0dba",
+     "point": "Helicopter flight from Kathmandu to the Everest region and return"
+    },
+    {
+     "id": "6aaa5a8a454648c4bd2d0dbb",
+     "point": "Lukla refueling/operational stop where required"
+    },
+    {
+     "id": "6aaa5a8c454648c4bd2d0dbc",
+     "point": "Ground transportation required for the scheduled tour"
+    }
+   ]
+  },
+  {
+   "id": "6aaa5ab1454648c4bd2d0dbd",
+   "heading": "Helicopter & Flight Services",
+   "icon": "transport",
+   "points": [
+    {
+     "id": "6aaa5ad4454648c4bd2d0dbe",
+     "point": "Shared or private helicopter service according to the selected package"
+    },
+    {
+     "id": "6aaa5ad6454648c4bd2d0dbf",
+     "point": "Experienced and licensed helicopter pilot"
+    },
+    {
+     "id": "6aaa5ad9454648c4bd2d0dc0",
+     "point": "Standard aviation and operational charges"
+    },
+    {
+     "id": "6aaa5adb454648c4bd2d0dc1",
+     "point": "Applicable landing and airport fees according to the package"
+    },
+    {
+     "id": "6aaa5add454648c4bd2d0dc2",
+     "point": "High-altitude oxygen availability for emergency use as provided by the operator"
+    }
+   ]
+  },
+  {
+   "id": "6aaa5b05454648c4bd2d0dc3",
+   "heading": "Meals & Drinks",
+   "icon": "food",
+   "points": [
+    {
+     "id": "6aaa5b23454648c4bd2d0dc4",
+     "point": "Breakfast at Hotel Everest View or designated breakfast location, if included in the selected package"
+    },
+    {
+     "id": "6aaa5b25454648c4bd2d0dc5",
+     "point": "Tea, coffee, or refreshments according to the selected package"
+    }
+   ]
+  },
+  {
+   "id": "6aaa5b33454648c4bd2d0dc6",
+   "heading": "Guide & Porter",
+   "icon": "guide",
+   "points": [
+    {
+     "id": "6aaa5b43454648c4bd2d0dc7",
+     "point": "Airport assistance"
+    },
+    {
+     "id": "6aaa5b44454648c4bd2d0dc8",
+     "point": "Tour representative support"
+    },
+    {
+     "id": "6aaa5b45454648c4bd2d0dc9",
+     "point": "Flight and itinerary briefing"
+    },
+    {
+     "id": "6aaa5b46454648c4bd2d0dca",
+     "point": "Assistance with airport and helicopter procedures"
+    }
+   ]
+  },
+  {
+   "id": "6aaa5b5f454648c4bd2d0dcb",
+   "heading": "Permits & Fees",
+   "icon": "permits",
+   "points": [
+    {
+     "id": "6aaa5b69454648c4bd2d0dcc",
+     "point": "Applicable national park or local entry fees where included in the selected package"
+    },
+    {
+     "id": "6aaa5b6a454648c4bd2d0dcd",
+     "point": "Airport taxes and applicable government charges as specified by the operator"
+    }
+   ]
+  }
+ ],
+ "exclusions": [
+  {
+   "id": "6aaa5b75454648c4bd2d0dce",
+   "heading": "Transportation",
+   "icon": "transport",
+   "points": [
+    {
+     "id": "6aaa5b82454648c4bd2d0dcf",
+     "point": "International airfare to and from Nepal"
+    },
+    {
+     "id": "6aaa5b83454648c4bd2d0dd0",
+     "point": "Transportation outside the specified Kathmandu pickup and drop-off area"
+    },
+    {
+     "id": "6aaa5b87454648c4bd2d0dd1",
+     "point": "Private transportation requested beyond the scheduled itinerary"
+    }
+   ]
+  },
+  {
+   "id": "6aaa5b97454648c4bd2d0dd2",
+   "heading": "Food & Drinks",
+   "icon": "food",
+   "points": [
+    {
+     "id": "6aaa5ba0454648c4bd2d0dd3",
+     "point": "Meals not specifically mentioned in the package"
+    },
+    {
+     "id": "6aaa5ba1454648c4bd2d0dd4",
+     "point": "Additional food and beverages"
+    },
+    {
+     "id": "6aaa5ba5454648c4bd2d0dd5",
+     "point": "Alcoholic drinks"
+    },
+    {
+     "id": "6aaa5bab454648c4bd2d0dd6",
+     "point": "Personal snacks and refreshments"
+    }
+   ]
+  },
+  {
+   "id": "6aaa5bbf454648c4bd2d0dd7",
+   "heading": "Personal Expenses",
+   "icon": "personal",
+   "points": [
+    {
+     "id": "6aaa5bc9454648c4bd2d0dd8",
+     "point": "Nepal tourist visa"
+    },
+    {
+     "id": "6aaa5bca454648c4bd2d0dd9",
+     "point": "Personal travel insurance"
+    },
+    {
+     "id": "6aaa5bcb454648c4bd2d0dda",
+     "point": "Personal medications"
+    },
+    {
+     "id": "6aaa5bcc454648c4bd2d0ddb",
+     "point": "Personal clothing and equipment"
+    },
+    {
+     "id": "6aaa5bce454648c4bd2d0ddc",
+     "point": "Souvenirs and photography expenses"
+    },
+    {
+     "id": "6aaa5bd1454648c4bd2d0ddd",
+     "point": "Tips for pilots, guides, drivers, and support staff"
+    }
+   ]
+  },
+  {
+   "id": "6aaa5c6c454648c4bd2d0dde",
+   "heading": "Other Exclusions",
+   "icon": "info",
+   "points": [
+    {
+     "id": "6aaa5c79454648c4bd2d0ddf",
+     "point": "Emergency evacuation or medical treatment"
+    },
+    {
+     "id": "6aaa5c7a454648c4bd2d0de0",
+     "point": "Additional helicopter hours caused by personal requests"
+    },
+    {
+     "id": "6aaa5c7b454648c4bd2d0de1",
+     "point": "Costs resulting from weather-related delays or cancellations where not covered by the operator"
+    },
+    {
+     "id": "6aaa5c7c454648c4bd2d0de2",
+     "point": "Additional accommodation caused by flight disruption"
+    },
+    {
+     "id": "6aaa5c7d454648c4bd2d0de3",
+     "point": "Any services not specifically mentioned under the Included section"
+    }
+   ]
+  }
+ ],
+ "packingList": [
+  {
+   "id": "6aaa5cd1454648c4bd2d0de5",
+   "category": "Clothing",
+   "items": [
+    {
+     "id": "6aaa5cd6454648c4bd2d0de6",
+     "item": "Warm down jacket"
+    },
+    {
+     "id": "6aaa5cd9454648c4bd2d0de7",
+     "item": "Thermal base layer"
+    },
+    {
+     "id": "6aaa5cdb454648c4bd2d0de8",
+     "item": "Fleece or insulating layer"
+    },
+    {
+     "id": "6aaa5cdf454648c4bd2d0de9",
+     "item": "Waterproof/windproof jacket"
+    },
+    {
+     "id": "6aaa5cfd454648c4bd2d0dea",
+     "item": "Thermal trousers"
+    },
+    {
+     "id": "6aaa5d00454648c4bd2d0deb",
+     "item": "Warm trekking trousers"
+    },
+    {
+     "id": "6aaa5d01454648c4bd2d0dec",
+     "item": "Comfortable travel clothes for Kathmandu"
+    }
+   ]
+  },
+  {
+   "id": "6aaa5d10454648c4bd2d0ded",
+   "category": "Head & Hand Protection",
+   "items": [
+    {
+     "id": "6aaa5d18454648c4bd2d0dee",
+     "item": "Warm woolen hat"
+    },
+    {
+     "id": "6aaa5d1a454648c4bd2d0def",
+     "item": "Sun hat or cap"
+    },
+    {
+     "id": "6aaa5d1c454648c4bd2d0df0",
+     "item": "Warm gloves"
+    },
+    {
+     "id": "6aaa5d1f454648c4bd2d0df1",
+     "item": "Inner gloves"
+    },
+    {
+     "id": "6aaa5d20454648c4bd2d0df2",
+     "item": "Neck gaiter or buff"
+    },
+    {
+     "id": "6aaa5d23454648c4bd2d0df3",
+     "item": "UV-protection sunglasses"
+    },
+    {
+     "id": "6aaa5d26454648c4bd2d0df4",
+     "item": "Face covering for cold or wind"
+    }
+   ]
+  },
+  {
+   "id": "6aaa5d53454648c4bd2d0df5",
+   "category": "Footwear",
+   "items": [
+    {
+     "id": "6aaa5d5a454648c4bd2d0df6",
+     "item": "Warm, comfortable shoes"
+    },
+    {
+     "id": "6aaa5d5d454648c4bd2d0df7",
+     "item": "Lightweight trekking shoes"
+    },
+    {
+     "id": "6aaa5d60454648c4bd2d0df8",
+     "item": "Warm socks"
+    },
+    {
+     "id": "6aaa5d62454648c4bd2d0df9",
+     "item": "Thermal socks"
+    },
+    {
+     "id": "6aaa5d65454648c4bd2d0dfa",
+     "item": "Spare socks"
+    },
+    {
+     "id": "6aaa5d67454648c4bd2d0dfb",
+     "item": "Comfortable airport shoes"
+    },
+    {
+     "id": "6aaa5d6a454648c4bd2d0dfc",
+     "item": "Optional lightweight gaiters"
+    }
+   ]
+  },
+  {
+   "id": "6aaa5d9e454648c4bd2d0dfd",
+   "category": "Bags & Personal Items",
+   "items": [
+    {
+     "id": "6aaa5dac454648c4bd2d0dfe",
+     "item": "Small daypack"
+    },
+    {
+     "id": "6aaa5daf454648c4bd2d0dff",
+     "item": "Small camera bag"
+    },
+    {
+     "id": "6aaa5db1454648c4bd2d0e00",
+     "item": "Waterproof bag"
+    },
+    {
+     "id": "6aaa5db3454648c4bd2d0e01",
+     "item": "Passport/document pouch"
+    },
+    {
+     "id": "6aaa5db6454648c4bd2d0e02",
+     "item": "Small personal backpack"
+    },
+    {
+     "id": "6aaa5db9454648c4bd2d0e03",
+     "item": "Zip-lock bags for valuables"
+    },
+    {
+     "id": "6aaa5dbc454648c4bd2d0e04",
+     "item": "Small reusable shopping bag"
+    }
+   ]
+  },
+  {
+   "id": "6aaa5dee454648c4bd2d0e05",
+   "category": "Health & Personal Care",
+   "items": [
+    {
+     "id": "6aaa5df3454648c4bd2d0e06",
+     "item": "Personal prescription medication"
+    },
+    {
+     "id": "6aaa5df4454648c4bd2d0e07",
+     "item": "Basic first-aid supplies"
+    },
+    {
+     "id": "6aaa5df8454648c4bd2d0e08",
+     "item": "Sunscreen SPF 30–50"
+    },
+    {
+     "id": "6aaa5dfc454648c4bd2d0e09",
+     "item": "Lip balm with SPF"
+    },
+    {
+     "id": "6aaa5dfe454648c4bd2d0e0a",
+     "item": "Wet wipes"
+    },
+    {
+     "id": "6aaa5e00454648c4bd2d0e0b",
+     "item": "Personal toiletries"
+    },
+    {
+     "id": "6aaa5e03454648c4bd2d0e0c",
+     "item": "Hand sanitizer"
+    }
+   ]
+  },
+  {
+   "id": "6aaa5e39454648c4bd2d0e0d",
+   "category": "Electronics & Documents",
+   "items": [
+    {
+     "id": "6aaa5e41454648c4bd2d0e0e",
+     "item": "Passport"
+    },
+    {
+     "id": "6aaa5e42454648c4bd2d0e0f",
+     "item": "Travel insurance documents"
+    },
+    {
+     "id": "6aaa5e43454648c4bd2d0e10",
+     "item": "Mobile phone"
+    },
+    {
+     "id": "6aaa5e47454648c4bd2d0e11",
+     "item": "Camera"
+    },
+    {
+     "id": "6aaa5e4a454648c4bd2d0e12",
+     "item": "Power bank"
+    },
+    {
+     "id": "6aaa5e4d454648c4bd2d0e13",
+     "item": "Charging cable"
+    },
+    {
+     "id": "6aaa5e50454648c4bd2d0e14",
+     "item": "Extra batteries or memory card"
+    }
+   ]
+  },
+  {
+   "id": "6aaa5e76454648c4bd2d0e15",
+   "category": "Optional Useful Items",
+   "items": [
+    {
+     "id": "6aaa5e7c454648c4bd2d0e16",
+     "item": "Binoculars"
+    },
+    {
+     "id": "6aaa5e7d454648c4bd2d0e17",
+     "item": "Small thermos"
+    },
+    {
+     "id": "6aaa5e7f454648c4bd2d0e18",
+     "item": "Travel pillow"
+    },
+    {
+     "id": "6aaa5e82454648c4bd2d0e19",
+     "item": "Snacks"
+    },
+    {
+     "id": "6aaa5e86454648c4bd2d0e1a",
+     "item": "Energy bars"
+    },
+    {
+     "id": "6aaa5e88454648c4bd2d0e1b",
+     "item": "Notebook"
+    },
+    {
+     "id": "6aaa5e8a454648c4bd2d0e1c",
+     "item": "Small reusable water bottle"
+    }
+   ]
+  }
+ ],
+ "tripInfoSections": [
+  {
+   "id": "6aaa658a454648c4bd2d0e2d",
+   "title": "Accommodation",
+   "icon": "info",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "No overnight accommodation is included in the one-day Everest Base Camp Helicopter Tour. Travelers stay at their own hotel in Kathmandu, while hotel pickup and drop-off are arranged as part of the tour.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aaa659b454648c4bd2d0e2e",
+   "title": "Food & Meals",
+   "icon": "food",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Breakfast is generally provided during the scheduled stop at Hotel Everest View or the designated breakfast location, depending on the package. Tea, coffee, and other refreshments may also be available. Any special dietary requirements should be communicated in advance.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aaa65a8454648c4bd2d0e2f",
+   "title": "Water & Hydration",
+   "icon": "water",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Travelers should carry a reusable water bottle and stay well hydrated before and during the tour. Drinking water can be obtained at the designated stop. Because the tour involves rapid exposure to high altitude, maintaining adequate hydration is important.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aaa65b3454648c4bd2d0e30",
+   "title": "Luggage & Packing",
+   "icon": "luggage",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Only a small daypack is recommended for the helicopter tour. Keep essential documents, medication, camera equipment, valuables, and personal necessities with you. Large luggage can be left at your Kathmandu hotel. Warm clothing is essential because temperatures at the high-altitude landing area can be extremely cold.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aaa65bf454648c4bd2d0e31",
+   "title": "Flights & Transport",
+   "icon": "flights",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The tour includes hotel pickup and transfer to Tribhuvan International Airport, followed by a helicopter flight from Kathmandu toward the Everest region and return. Lukla may be used as a refueling or operational stop depending on the flight plan. Flight routes, departure times, and landing locations can change according to weather and aviation conditions.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aaa65cd454648c4bd2d0e32",
+   "title": "Travel Insurance",
+   "icon": "insurance",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Comprehensive travel insurance is strongly recommended for the tour. The insurance should cover emergency medical treatment and helicopter evacuation at high altitude. Travelers should check their policy carefully before departure to ensure that helicopter sightseeing and high-altitude activities are covered.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aaa65da454648c4bd2d0e33",
+   "title": "Visa & Documents",
+   "icon": "visa",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Travelers should carry a valid passport, valid Nepal entry documentation, travel insurance details, and emergency contact information. Important documents should be kept accessible throughout the tour, preferably in both digital and printed form.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aaa65fb454648c4bd2d0e34",
+   "title": "Health & Safety",
+   "icon": "info",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The helicopter tour involves a rapid ascent from Kathmandu to elevations above 5,000m. Passengers should avoid strenuous activity during the high-altitude stop and follow all instructions provided by the pilot and crew. Anyone experiencing headache, dizziness, nausea, breathing difficulty, or other symptoms should immediately inform the crew. Travelers with existing medical conditions should seek appropriate medical advice before the tour.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aaa660d454648c4bd2d0e35",
+   "title": "Helicopter Rescue",
+   "icon": "helicopter",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The helicopter provides direct access to and from the Everest region, while emergency arrangements depend on weather, aircraft availability, aviation restrictions, and operational conditions. Travel insurance covering helicopter evacuation is recommended for additional protection.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aaa661b454648c4bd2d0e36",
+   "title": "Guide & Support",
+   "icon": "guide",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "A tour representative assists with airport procedures, flight preparation, and the day's schedule. The helicopter is operated by an experienced pilot and crew, who provide safety instructions before departure. The pilot has the final authority regarding the flight route, landing location, and any changes required for safety.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "tag": "h3",
+       "type": "heading",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aaa6630454648c4bd2d0e37",
+   "title": "Weather & Seasons",
+   "icon": "weather",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Spring from March to May and autumn from September to November generally offer favorable conditions and good Himalayan visibility. The monsoon period from June to August can bring cloud, rain, and flight disruptions, while winter from December to February can bring very cold temperatures, snowfall, and strong winds. Flights may be delayed, rerouted, or cancelled when conditions are unsuitable.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aaa6641454648c4bd2d0e38",
+   "title": "Electricity & Wi-Fi",
+   "icon": "electricity",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Electricity, Wi-Fi, and charging facilities are generally available at hotels in Kathmandu. Facilities at high-altitude locations are more limited. Travelers should charge their electronic devices before departure and carry a fully charged power bank for phones and cameras.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aaa6654454648c4bd2d0e39",
+   "title": "Hot Showers",
+   "icon": "shower",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Hot showers are available at the traveler's hotel in Kathmandu. No shower facilities are required during the one-day helicopter tour, as the high-altitude stops are short and focused on sightseeing and photography.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aaa6668454648c4bd2d0e3a",
+   "title": "Money & ATMs",
+   "icon": "money",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The official currency of Nepal is the Nepalese Rupee (NPR). ATMs and card facilities are readily available in Kathmandu. Carrying some cash is recommended for personal expenses, refreshments, or other small purchases during the day.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aaa667f454648c4bd2d0e3b",
+   "title": "Tipping",
+   "icon": "tipping",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Tipping is not mandatory but is appreciated for good service. Travelers may provide tips to the pilot, guide, driver, or other support staff according to their satisfaction and personal preference.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "tag": "h3",
+       "type": "heading",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  },
+  {
+   "id": "6aaa6691454648c4bd2d0e3c",
+   "title": "General Information",
+   "icon": "info",
+   "content": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The Everest Base Camp with Heli Tour is a one-day experience beginning and ending in Kathmandu. The maximum altitude is approximately ",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        },
+        {
+         "mode": "normal",
+         "text": "5,545m (18,192ft) at Kala Patthar",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 1,
+         "version": 1
+        },
+        {
+         "mode": "normal",
+         "text": ", depending on the designated landing point and operating conditions. Everest Base Camp is approximately ",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        },
+        {
+         "mode": "normal",
+         "text": "5,364m (17,598ft)",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 1,
+         "version": 1
+        },
+        {
+         "mode": "normal",
+         "text": ". High-altitude landings are subject to weather, aircraft performance, passenger weight, and applicable aviation regulations.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "image": null
+  }
+ ],
+ "gpsCoordinates": [],
+ "groupDiscounts": [],
+ "faqs": [
+  {
+   "id": "6aaa66db454648c4bd2d0e3d",
+   "question": "How long is the Everest Base Camp Helicopter Tour?\n",
+   "category": "general",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The Everest Base Camp Helicopter Tour is a one-day experience from Kathmandu. The complete tour generally takes around 4–6 hours, depending on weather, flight conditions, landing arrangements, and scheduled stops.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa6738454648c4bd2d0e3e",
+   "question": "What is the maximum altitude of the helicopter tour?\n",
+   "category": "general",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The maximum altitude is approximately 5,545m (18,192ft) at Kala Patthar, depending on the designated landing point and operating conditions. Everest Base Camp itself is approximately 5,364m (17,598ft).",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa673a454648c4bd2d0e3f",
+   "question": "Do I need trekking experience for this tour?\n",
+   "category": "general",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "No trekking experience is required because the tour is conducted by helicopter. Passengers only need to be comfortable with a short high-altitude landing and follow the crew's safety instructions.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa6772454648c4bd2d0e40",
+   "question": "Do I need a permit for the Everest Base Camp Helicopter Tour?\n",
+   "category": "insurance_visa",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Applicable entry fees or permits for the Everest region may be required depending on the flight and landing arrangements. These requirements are normally handled or advised by the tour operator before departure.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa6779454648c4bd2d0e41",
+   "question": "Do I need travel insurance for the helicopter tour?\n",
+   "category": "insurance_visa",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Travel insurance is strongly recommended, particularly insurance that covers emergency medical treatment and helicopter evacuation. Travelers should confirm that their policy covers high-altitude activities.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa6797454648c4bd2d0e42",
+   "question": "Is a guide provided for the helicopter tour?\n",
+   "category": "guides_staff",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "A tour representative assists with airport procedures, flight preparation, and the day's schedule. The helicopter flight is operated by a licensed and experienced pilot and crew.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa679f454648c4bd2d0e43",
+   "question": "Will there be a safety briefing before the flight?\n",
+   "category": "guides_staff",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, passengers receive safety and flight instructions before departure. The pilot and crew also provide guidance regarding high-altitude landing procedures and passenger movement around the helicopter.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa67b7454648c4bd2d0e44",
+   "question": "Do I need accommodation for the helicopter tour?\n",
+   "category": "accommodation_facilities",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "No overnight accommodation is required because the tour starts and ends in Kathmandu on the same day. Hotel pickup and drop-off can be arranged according to the package.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa67bf454648c4bd2d0e45",
+   "question": "What is included in the helicopter tour package?\n",
+   "category": "accommodation_facilities",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The package generally includes Kathmandu hotel transfers, the helicopter flight, airport assistance, and applicable services stated in the booking. Breakfast at the Everest View area is included only when specified in the selected package.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa680a454648c4bd2d0e46",
+   "question": "Is breakfast included in the Everest Base Camp Helicopter Tour?\n",
+   "category": "food_drinks",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Breakfast is generally arranged during the scheduled stop at Syangboche or Hotel Everest View when included in the package. The exact breakfast arrangement can vary depending on the flight schedule and operating conditions.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa680c454648c4bd2d0e47",
+   "question": "Can special dietary requirements be arranged?\n",
+   "category": "food_drinks",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Vegetarian meals are generally available, while other dietary requirements should be communicated in advance. Availability of specific meals may depend on the breakfast location.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa682f454648c4bd2d0e48",
+   "question": "What is the best season for the Everest Helicopter Tour?\n",
+   "category": "weather_seasons",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Spring and autumn generally provide favorable weather and good Himalayan visibility. However, helicopter flights operate according to actual daily weather conditions rather than season alone.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa6830454648c4bd2d0e49",
+   "question": "Can the helicopter tour be cancelled because of weather?\n",
+   "category": "general",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, flights may be delayed, rerouted, shortened, or cancelled because of poor visibility, strong winds, cloud, snowfall, or other unsafe conditions. The pilot has the final decision regarding flight operations.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa684b454648c4bd2d0e4a",
+   "question": "Can I get altitude sickness on a helicopter tour?\n",
+   "category": "health_safety",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Yes, because the flight takes passengers rapidly from Kathmandu to elevations above 5,000m. The high-altitude stop is kept short, and passengers should avoid strenuous activity and immediately report any symptoms to the crew.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa684c454648c4bd2d0e4b",
+   "question": "Is the helicopter tour suitable for everyone?\n",
+   "category": "health_safety",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Most healthy travelers can participate, but the rapid altitude gain can be challenging for some people. Travelers with heart, lung, or other significant medical conditions should consult a medical professional before booking.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa6857454648c4bd2d0e4c",
+   "question": "What should I do if I feel unwell at high altitude?\n",
+   "category": "health_safety",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Inform the pilot or crew immediately if you experience headache, dizziness, nausea, breathing difficulty, or unusual weakness. Follow the crew's instructions and do not undertake unnecessary physical activity at the landing point.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa6880454648c4bd2d0e4d",
+   "question": "What should I wear for the Everest Helicopter Tour?\n",
+   "category": "packing_gear",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Warm layered clothing is recommended, including a down jacket, thermal layer, warm trousers, gloves, and a hat. Temperatures at Kala Patthar can be extremely cold even when Kathmandu has mild weather.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa6882454648c4bd2d0e4e",
+   "question": "What should I bring with me?\n",
+   "category": "packing_gear",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Carry your passport, travel documents, medication, sunglasses, sunscreen, a camera or phone, and a small amount of water. A small daypack is sufficient for the tour.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa68a2454648c4bd2d0e4f",
+   "question": "How can I book the Everest Base Camp Helicopter Tour?\n",
+   "category": "booking_payments",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "You can book the tour by providing your preferred travel date, number of passengers, Kathmandu hotel details, and preferred shared or private helicopter option. The operator will then confirm availability and booking requirements.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa68a3454648c4bd2d0e50",
+   "question": "Can I book a private helicopter?\n",
+   "category": "booking_payments",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Private helicopter arrangements may be available depending on aircraft availability and the selected package. The price and passenger capacity will depend on the aircraft and operating conditions.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa68ca454648c4bd2d0e51",
+   "question": "Can the tour date be changed?\n",
+   "category": "booking_payments",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Date changes may be possible depending on helicopter availability, weather conditions, and the operator's booking policy. Any applicable additional costs or restrictions should be confirmed before changing the date.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa68d7454648c4bd2d0e52",
+   "question": "Where does the Everest Base Camp Helicopter Tour start?\n",
+   "category": "transportation_flights",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The tour starts from Kathmandu, with hotel pickup followed by transfer to Tribhuvan International Airport. The helicopter then flies toward the Everest region before returning to Kathmandu.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa68d9454648c4bd2d0e53",
+   "question": "Does the helicopter land at Everest Base Camp?\n",
+   "category": "transportation_flights",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "The helicopter generally provides an aerial view of Everest Base Camp, while a landing may be arranged at Kala Patthar or another approved location depending on current operating and aviation conditions.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      },
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  },
+  {
+   "id": "6aaa6903454648c4bd2d0e54",
+   "question": "Is Lukla included in the helicopter route?\n",
+   "category": "transportation_flights",
+   "answer": {
+    "root": {
+     "type": "root",
+     "format": "",
+     "indent": 0,
+     "version": 1,
+     "children": [
+      {
+       "type": "paragraph",
+       "format": "",
+       "indent": 0,
+       "version": 1,
+       "children": [
+        {
+         "mode": "normal",
+         "text": "Lukla is commonly used as a route or refueling point depending on the helicopter's flight plan and operational requirements. The exact route may change according to weather, fuel, air traffic, and safety conditions.",
+         "type": "text",
+         "style": "",
+         "detail": 0,
+         "format": 0,
+         "version": 1
+        }
+       ],
+       "direction": null,
+       "textStyle": "",
+       "textFormat": 0
+      }
+     ],
+     "direction": null
+    }
+   },
+   "isFeatured": false
+  }
+ ],
+ "metaTitle": "Everest Base Camp Helicopter Tour – 1 Day",
+ "metaDescription": "Experience the Everest Base Camp Helicopter Tour in one day, enjoying breathtaking Himalayan views, Mount Everest scenery, and a memorable aerial adventure in Nepal.",
+ "updatedAt": "2026-11-03T06:49:12.924Z",
+ "createdAt": "2026-09-16T09:17:44.985Z",
+ "highlightsText": "Experience the majestic Everest region on a spectacular one-day helicopter journey from Kathmandu.\nFly over the legendary Khumbu Valley, Lukla, Namche Bazaar, Tengboche, and surrounding Himalayan landscapes.\nEnjoy breathtaking aerial views of Mount Everest, Lhotse, Nuptse, Ama Dablam, Pumori, and other Himalayan peaks.\nExperience a high-altitude landing at Kala Patthar, subject to weather, operational conditions, and applicable regulations.\nSee Everest Base Camp and the Khumbu Glacier from an unforgettable aerial perspective.\nEnjoy breakfast at the renowned Hotel Everest View in Syangboche with panoramic Himalayan views.\nExperience the dramatic landscape of the Khumbu region without undertaking a multi-day trek.\nCapture spectacular photographs of Everest, glaciers, Sherpa settlements, and Himalayan valleys from the helicopter.\nComplete the Everest experience in a single day with an early-morning departure and return to Kathmandu.\nEnjoy a comfortable and time-efficient alternative to the traditional Everest Base Camp trekking journey."
+}

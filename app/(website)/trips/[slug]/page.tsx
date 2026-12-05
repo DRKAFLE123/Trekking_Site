@@ -7,6 +7,7 @@ import config from "@/payload/payload.config";
 import { TREK_CARD_SELECT, TREK_LINK_POPULATE } from "@/lib/payload-select";
 import TrekDetailClient from "@/components/TrekDetailClient";
 import cloudinaryLoader, { getMediaUrl } from "@/lib/cloudinary-loader";
+import { lexicalToParagraphs } from "@/lib/lexical-text";
 
 export const revalidate = 86400; // Revalidate every 24 hours (86400 seconds) as requested
 
@@ -228,6 +229,12 @@ export default async function TripDetailPage({ params }: TripDetailPageProps) {
   // schema valid; emitting an empty string or the media object breaks it.
   if (trekImageUrl) trekSchema.image = trekImageUrl;
 
+  // Schema: FAQPage, from the same FAQs the page shows (answers are in the HTML even when collapsed).
+  const faqEntities = faqs
+    .map((f: any) => ({ q: String(f.question || "").trim(), a: lexicalToParagraphs(f.answer).join(" ").trim() }))
+    .filter((f) => f.q && f.a)
+    .map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } }));
+
   return (
     <>
       {/* Inject Schema tags dynamically */}
@@ -243,6 +250,14 @@ export default async function TripDetailPage({ params }: TripDetailPageProps) {
           __html: JSON.stringify(trekSchema).replace(/</g, "\\u003c"),
         }}
       />
+      {faqEntities.length > 0 && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqEntities }).replace(/</g, "\\u003c"),
+          }}
+        />
+      )}
 
       <TrekDetailClient
         trek={trek}
