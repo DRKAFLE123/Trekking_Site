@@ -188,6 +188,17 @@ Targets: 100–300 real Google clicks/month by end of Nov 2026, 1,000–2,000 by
       Verified: 10/10 pages show new content, head 29/29 unchanged, 196/196 sitemap URLs 200. Skipped Poon Hill 15
       (itinerary unconfirmed). Not done: image alts (look at photos first), FAQPage schema on trek pages (none exists),
       links to December posts once live, update the Kailash status when the border reopens.
+- [x] 5 Dec: deployed a64d234: FAQPage JSON-LD on every trip page (server-side in trips/[slug]/page.tsx, from the FAQs
+      the page shows; UI unchanged) + 301 /trips/everest-base-camp-with-heli-tour -> trek 24 (trek 49 was the same 1-day
+      heli tour; full backup in seo-plan/trip-upgrades/backup/full-49-*.json; nothing in the CMS references it).
+      **Trek 49 still exists** (sitemap lists the redirecting URL): delete it in the CMS after Aryan confirms.
+      55 old "FAQs"-collection entries detached from treks 1 and 2 (they doubled those pages' FAQs; still on /faqs;
+      old links in backup/faq-collection-links.json). 54 alt texts written after viewing every photo (list + old alts:
+      seo-plan/trip-upgrades/media.tsv). Kailash hero #374 looks AI-made (sparkle watermark); #371 Potala and #366 are
+      not on the Kailash route; Gokyo gallery has #258 twice and an airport photo (#14). Links to posts 101/102 added on
+      EBC, Gokyo, Langtang, Mardi. Verified: head 29/29 unchanged, 198/199 sitemap URLs 200 (the 1 is trek 49's 308).
+      Poon Hill: Aryan says 7 days; itinerary lists 9 (needs his pick of which days to merge).
+      Trip FAQ answers render as plain text (links inside FAQ answers are not clickable on the page).
 - [ ] A6 Client stops self-clicking
 - [~] B Month 1 posts. Post 1 "Mardi Himal Trek Difficulty" is CMS draft **id 90** (30 Oct), waiting for Aryan to
       review/publish in the admin. Converter: `scripts/.out/md-to-draft.ts` (FILE=<md> DRY=1 → then without DRY). Source file:
