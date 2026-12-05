@@ -206,6 +206,17 @@ Targets: 100–300 real Google clicks/month by end of Nov 2026, 1,000–2,000 by
       Verified: head 29/29 (only / and Poon Hill changed, intended), 198/198 sitemap URLs 200.
       Re-check CTR of these in GSC around 19 Dec. Tibetan culture, Tilicho, how-cold, religion: rank 12-50, so a title won't fix them;
       they need content work. EBC cost post 97 already has Nepali/SAARC permit prices.
+- [x] 5 Dec: 4 weak posts rewritten (plan seo-plan/2026-12-05-content-plan-4-pages.md, Aryan approved incl. neutral Tibet
+      history wording) and saved as DRAFTS ON TOP of the live posts, SCHEDULED 09:00 Nepal: 63 Tibetan culture (8 Dec),
+      50 Tilicho (11 Dec), 61 How cold Everest (14 Dec), 57 Religion in Nepal (17 Dec). Files: seo-plan/posts/2026-12-08/11/14/17-*.md
+      (each with sources + "Notes for Aryan"). Until each publishes, do NOT run payload.update scripts on these 4 posts.
+      Loaded with: md-to-draft UPDATE=id ON_TOP=1 -> post-extras -> sched. Converter hangs on body lines starting with "#"
+      that aren't ##/### (e.g. "#807") and needs a clean Slug cell (no "(unchanged)").
+      Client fixes found: Tilicho trip 34 gallery has wrong photos (#594 Mustang, #595 ABC, #598 Dhaulagiri; #529/#564/#592 dup
+      of #563), its altitudes differ (Khangsar, Thorong Phedi, Muktinath), one FAQ has its answer in the question, price
+      16d < 14d AC; Upper Mustang trek 29 permit still US$500 (now US$50/day); check Tibet tour 56 is still sold (Kerung closed).
+      Media #820-824 (old Tibet images: collage, thumbnails, AI) and #790 (AI banner) dropped from posts; #306 has a photographer
+      watermark; #450 camera stamp. After each goes live: request indexing in GSC; re-check positions ~4 weeks later.
 - [ ] A6 Client stops self-clicking
 - [~] B Month 1 posts. Post 1 "Mardi Himal Trek Difficulty" is CMS draft **id 90** (30 Oct), waiting for Aryan to
       review/publish in the admin. Converter: `scripts/.out/md-to-draft.ts` (FILE=<md> DRY=1 → then without DRY). Source file:
