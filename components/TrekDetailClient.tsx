@@ -196,6 +196,30 @@ const DEFAULT_PACKING_LIST: PackingCategory[] = [
   ]},
 ];
 
+// FAQ answer inline: text and clickable links, kept inside the existing single <p> so the layout is unchanged.
+const SITE = "https://natureheaventreks.com";
+function faqAnswerInline(answer: any): React.ReactNode {
+  if (!answer?.root?.children) return null;
+  let k = 0;
+  const walk = (nodes: any[]): React.ReactNode[] =>
+    nodes.flatMap((n: any): React.ReactNode[] => {
+      if (n.type === "text") return [n.format & 1 ? <strong key={k++}>{n.text}</strong> : n.text];
+      if (n.type === "linebreak") return [" "];
+      if (n.type === "link" && n.fields?.url) {
+        const url: string = n.fields.url;
+        const internal = url.startsWith(SITE) || url.startsWith("/");
+        return [
+          <a key={k++} href={internal ? url.replace(SITE, "") || "/" : url} className="text-secondary hover:underline font-semibold"
+             {...(internal ? {} : { target: "_blank", rel: "noopener noreferrer" })}>
+            {walk(n.children || [])}
+          </a>,
+        ];
+      }
+      return n.children ? walk(n.children) : [];
+    });
+  return answer.root.children.flatMap((block: any, i: number) => (i ? [" ", ...walk([block])] : walk([block])));
+}
+
 // ── Default FAQ fallback ─────────────────────────────────────────────────────
 const DEFAULT_FAQS = [
   { id: "df1", question: "What is the best time of year for this trek?", answer: "The best seasons are Spring (March–May) and Autumn (September–November). Skies are clear and weather is stable during these months.", category: "weather_seasons" },
@@ -1511,6 +1535,7 @@ export default function TrekDetailClient({ trek, similarTreks, testimonials, faq
                     ? (() => { const extract = (nodes: any[]): string => nodes.map(n => n.type==="text"?(n.text||""):(n.children?extract(n.children):"")).join(" "); return extract(f.answer.root.children); })()
                     : (Array.isArray(f.answer) ? f.answer.map((b:any) => b?.children?.map((c:any)=>c?.text).join("")||"").join(" ") : "")),
               category: f.category || "general",
+              answerNode: typeof f.answer === "object" ? faqAnswerInline(f.answer) : null,
             }));
 
             const grouped: Record<string,any[]> = {};
@@ -1566,7 +1591,7 @@ export default function TrekDetailClient({ trek, similarTreks, testimonials, faq
                                     </span>
                                   </button>
                                   <div className={`overflow-hidden transition-all duration-300 ${isOpen ? "max-h-[600px] opacity-100" : "max-h-0 opacity-0"}`}>
-                                    <p className="px-4 pb-4 text-xs md:text-sm text-[#6B6B6B] leading-relaxed border-t border-[#E5E5E5]/40 pt-3">{faq.answer}</p>
+                                    <p className="px-4 pb-4 text-xs md:text-sm text-[#6B6B6B] leading-relaxed border-t border-[#E5E5E5]/40 pt-3">{faq.answerNode ?? faq.answer}</p>
                                   </div>
                                 </div>
                               );
