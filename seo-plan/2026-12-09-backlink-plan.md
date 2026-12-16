@@ -2,7 +2,7 @@
 
 **Why:** the GSC review (1 Nov – 8 Dec) found that our content is indexed but stuck on pages 3–7, because the site has almost no authority.
 **Goal:** 10–15 *real* referring domains by the end of February 2027, then 5+ a month.
-**Who does what:** I find targets, check them, and draft every pitch, article and answer. Aryan or Krishna create the accounts and send or post each item after approving it.
+**Who does what:** I find and check targets and prepare topics, outlines and fact-checks. **Krishna writes the guest articles himself:** Good Tourism and We Are Global Travellers ban AI-written text (found 16 Dec). Aryan or Krishna create the accounts and send or post each item after approving it.
 
 ## Rules (Google's link-spam policy)
 - **Never:**
@@ -19,7 +19,7 @@
 ## Step 1: claim and fix what we already own (week 1; Aryan or client)
 - [ ] **Google Business Profile:** set the website to https://natureheaventreks.com (not the old natureheaventrek.com). Do the same on Bing Places and Apple Business Connect.
 - [ ] **TripAdvisor, Facebook, Instagram, YouTube "About":** set the website to the new domain.
-- [ ] **TAAN profile:** our footer badge links to taan.org.np/members/2152, which **returns 404 today (9 Dec)**. Find the correct member page and ask TAAN to show our website.
+- [x] **TAAN profile (16 Dec):** https://www.taan.org.np/members/2019-2094 shows natureheaventreks.com with a followed link. Nothing to ask for. Footer badge still goes to the TAAN homepage: change needs Aryan's OK.
 - [ ] **Other memberships:** only those the company really holds, each with its website listed: Nepal Tourism Board, KEEP, and the Nepal Mountaineering Association (for expeditions).
 - [ ] **Sites that link to the old domain:** use the old GSC property's Links report. Ask each site to change its link to the new domain. The old links still pass through the 301, but direct links are better.
 
@@ -43,9 +43,9 @@
   - What changed on the Langtang and Manang trails after the 2026 floods
 
 ## Step 3: guest articles (2 a month)
-- **Targets:** US, UK and AU travel or outdoor blogs with real readers. Also Nepal travel media that takes pitches: Nepali Traveller (no promotional content) and The Next Summit (pitch first, 2–4 weeks for an answer).
+- **Targets:** US, UK and AU travel or outdoor blogs with real readers. Checked list: `seo-plan/backlinks/guest-targets.md`. Nepali Traveller was rejected on 16 Dec (looks like link placement).
 - **Each article:** unique and fact-checked, with no copy of our own posts. The author bio links to our homepage or one guide.
-- **Next for me:** a checked list of 30 targets (traffic, real editor, guidelines, contact). Then one pitch at a time for Aryan's OK.
+- **Done 16 Dec:** 15 guest targets + 17 PR/listing targets (`seo-plan/backlinks/`). Next: one pitch at a time for Aryan's OK.
 
 ## Step 4: relationships (the easiest real links)
 - **Past clients** who blog or have a YouTube channel: ask them to link to the trip they did.

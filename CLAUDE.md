@@ -217,6 +217,17 @@ Targets: 100–300 real Google clicks/month by end of Nov 2026, 1,000–2,000 by
       16d < 14d AC; Upper Mustang trek 29 permit still US$500 (now US$50/day); check Tibet tour 56 is still sold (Kerung closed).
       Media #820-824 (old Tibet images: collage, thumbnails, AI) and #790 (AI banner) dropped from posts; #306 has a photographer
       watermark; #450 camera stamp. After each goes live: request indexing in GSC; re-check positions ~4 weeks later.
+- [x] 9 Dec: GSC review 1 Nov-8 Dec: 165 clicks, 95 from Nepal (mostly self-clicks), ~2 real foreign clicks/day; position ~15 -> ~28
+      during Google's core update (10-24 Nov). Trip pages rank 50-85. Backlink plan: seo-plan/2026-12-09-backlink-plan.md.
+- [x] 16 Dec: rewrites 63, 50, 61 and posts 103-106 are live (106 by running the scheduler by hand: `gh workflow run publish-scheduled.yml`;
+      the 15 Dec 21:51 UTC run could not connect to the site for 10 min, cause unknown). 57 due 17 Dec, 107-111 still scheduled.
+      Security ce81019: dompurify 3.5.1, ws 8.23.2, cross-spawn 7.1.2 (0 critical/high; 5 moderate in drizzle-kit, no fix).
+      Verified: head 29/29 unchanged, 202/202 URLs 200. node_modules had vanished locally (cause unknown): `npm ci` restores it.
+      Backlink targets checked: seo-plan/backlinks/guest-targets.md (15) and pr-and-listing-targets.md (17). Nobody contacted yet.
+      TAAN page moved to https://www.taan.org.np/members/2019-2094 (already links to us). Footer badges are hard-coded in
+      components/Footer.tsx (TAAN homepage); the CMS affiliations entry still holds the dead /members/2152. Awaiting Aryan's OK to fix.
+      Ask client: TAAN key person is Bed Prasad Ghimire, site presents Krishna Ghimire; Krishna's years, licence, headshot;
+      who has walked the new Langtang route.
 - [ ] A6 Client stops self-clicking
 - [~] B Month 1 posts. Post 1 "Mardi Himal Trek Difficulty" is CMS draft **id 90** (30 Oct), waiting for Aryan to
       review/publish in the admin. Converter: `scripts/.out/md-to-draft.ts` (FILE=<md> DRY=1 → then without DRY). Source file:
