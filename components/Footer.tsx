@@ -28,7 +28,7 @@ export default function Footer() {
   const [statusType, setStatusType] = useState<"success" | "error" | "">("");
 
   const footerAssociations = [
-    { name: "TAAN", logo: "/taan.webp", url: "https://www.taan.org.np" },
+    { name: "TAAN", logo: "/taan.webp", url: "https://www.taan.org.np/members/2019-2094" },
     { name: "NMA", logo: "/nma.webp", url: "https://www.nepalmountaineering.org" },
     { name: "NTB", logo: "/ntb.webp", url: "https://nepaltourismboard.gov.np" },
     { name: "KEEP", logo: "/keep.webp", url: "https://www.keepnepal.org" },

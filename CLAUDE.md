@@ -224,8 +224,9 @@ Targets: 100–300 real Google clicks/month by end of Nov 2026, 1,000–2,000 by
       Security ce81019: dompurify 3.5.1, ws 8.23.2, cross-spawn 7.1.2 (0 critical/high; 5 moderate in drizzle-kit, no fix).
       Verified: head 29/29 unchanged, 202/202 URLs 200. node_modules had vanished locally (cause unknown): `npm ci` restores it.
       Backlink targets checked: seo-plan/backlinks/guest-targets.md (15) and pr-and-listing-targets.md (17). Nobody contacted yet.
-      TAAN page moved to https://www.taan.org.np/members/2019-2094 (already links to us). Footer badges are hard-coded in
-      components/Footer.tsx (TAAN homepage); the CMS affiliations entry still holds the dead /members/2152. Awaiting Aryan's OK to fix.
+      TAAN page moved to https://www.taan.org.np/members/2019-2094 (already links to us). TAAN footer badge fixed 16 Dec (Aryan's OK): visitors had been
+      getting the dead CMS link /members/2152. Footer badges come from the CMS (footerSettings > affiliations) after load;
+      the list in components/Footer.tsx is only the server-HTML fallback, so change BOTH.
       Ask client: TAAN key person is Bed Prasad Ghimire, site presents Krishna Ghimire; Krishna's years, licence, headshot;
       who has walked the new Langtang route.
 - [ ] A6 Client stops self-clicking
