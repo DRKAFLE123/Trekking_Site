@@ -229,6 +229,9 @@ Targets: 100–300 real Google clicks/month by end of Nov 2026, 1,000–2,000 by
       the list in components/Footer.tsx is only the server-HTML fallback, so change BOTH.
       Ask client: TAAN key person is Bed Prasad Ghimire, site presents Krishna Ghimire; Krishna's years, licence, headshot;
       who has walked the new Langtang route.
+- [x] 20 Dec: scheduler failure emails (15, 17, 18, 20 Dec): Hostinger refuses some GitHub machines (timeouts; a 403 seen in the
+      20 Dec test), and all retries came from one machine. publish-scheduled.yml now retries on up to 3 separate machines and only
+      fails (emails) if all 3 fail. No post was missed: 57 live 17 Dec, 107 live 19 Dec; 108-111 still scheduled (22, 25, 28, 31 Dec).
 - [ ] A6 Client stops self-clicking
 - [~] B Month 1 posts. Post 1 "Mardi Himal Trek Difficulty" is CMS draft **id 90** (30 Oct), waiting for Aryan to
       review/publish in the admin. Converter: `scripts/.out/md-to-draft.ts` (FILE=<md> DRY=1 → then without DRY). Source file:

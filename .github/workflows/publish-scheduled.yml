@@ -2,17 +2,63 @@ name: Publish scheduled blog posts
 
 # Publishes blog posts whose "Publish on" date has passed. The hourly call is the only
 # clock the site has; the logic lives in app/api/cron/publish-scheduled/route.ts.
+#
+# Sometimes a GitHub machine cannot connect to Hostinger at all, however often it retries.
+# So each retry is its own job: a new job gets a new machine, normally with another IP.
+# The run only fails (and emails us) when all three machines fail.
 on:
   schedule:
     - cron: "20 * * * *"
   workflow_dispatch:
 
+permissions: {}
+
+env:
+  SITE: https://natureheaventreks.com
+
 jobs:
   publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      ok: ${{ steps.call.outputs.ok }}
     steps:
       - name: Call the site
+        id: call
         run: |
-          curl --fail --silent --show-error --max-time 120 --retry 3 --retry-delay 30 \
-            -A "Mozilla/5.0 (compatible; NatureHeavenScheduler/1.0)" \
-            "https://natureheaventreks.com/api/cron/publish-scheduled?t=$(date +%s)"
+          ARGS=(--fail --silent --show-error --connect-timeout 30 --max-time 120 --retry 1 --retry-delay 15 -A "Mozilla/5.0 (compatible; NatureHeavenScheduler/1.0)")
+          if curl "${ARGS[@]}" "$SITE/api/cron/publish-scheduled?t=$(date +%s)"; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::This machine could not reach the site; trying another one."
+          fi
+
+  second-machine:
+    needs: publish
+    if: ${{ !cancelled() && needs.publish.outputs.ok != 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      ok: ${{ steps.call.outputs.ok }}
+    steps:
+      - name: Call the site
+        id: call
+        run: |
+          ARGS=(--fail --silent --show-error --connect-timeout 30 --max-time 120 --retry 1 --retry-delay 15 -A "Mozilla/5.0 (compatible; NatureHeavenScheduler/1.0)")
+          if curl "${ARGS[@]}" "$SITE/api/cron/publish-scheduled?t=$(date +%s)"; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::This machine could not reach the site; trying another one."
+          fi
+
+  third-machine:
+    needs: [publish, second-machine]
+    if: ${{ !cancelled() && needs.publish.outputs.ok != 'true' && needs.second-machine.outputs.ok != 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Wait 5 minutes, then call the site
+        run: |
+          sleep 300
+          ARGS=(--fail --silent --show-error --connect-timeout 30 --max-time 120 --retry 1 --retry-delay 15 -A "Mozilla/5.0 (compatible; NatureHeavenScheduler/1.0)")
+          curl "${ARGS[@]}" "$SITE/api/cron/publish-scheduled?t=$(date +%s)"
