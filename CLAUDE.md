@@ -1,6 +1,6 @@
 # Nature Heaven Treks & Expedition: project memory
 
-Read this first in every new chat. Update **Progress** at the end of every work session.
+Full hand-over (stack, rules, history, plan, tools): **`PROJECT-HANDBOOK.md`**. Read this first in every new chat. Update **Progress** at the end of every work session.
 
 @AGENTS.md
 

@@ -1,3 +1,8 @@
+# Nature Heaven Treks website
+
+Start with **`PROJECT-HANDBOOK.md`** (what the project is, rules, stack, history, plan, tools), then the
+newest entries in `CLAUDE.md` → "Progress". Never change the live site without Aryan's OK.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know
