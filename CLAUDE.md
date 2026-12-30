@@ -232,6 +232,21 @@ Targets: 100–300 real Google clicks/month by end of Nov 2026, 1,000–2,000 by
 - [x] 20 Dec: scheduler failure emails (15, 17, 18, 20 Dec): Hostinger refuses some GitHub machines (timeouts; a 403 seen in the
       20 Dec test), and all retries came from one machine. publish-scheduled.yml now retries on up to 3 separate machines and only
       fails (emails) if all 3 fail. No post was missed: 57 live 17 Dec, 107 live 19 Dec; 108-111 still scheduled (22, 25, 28, 31 Dec).
+- [x] 30 Dec: GSC review 1-28 Dec in `seo-plan/2026-12-30-gsc-review.md`: 37 clicks, only 6 from outside Nepal. Site healthy (206/206 URLs 200,
+      head 29/29 unchanged, posts 108-110 live, 111 due 31 Dec). Waiting for Aryan's OK: post 64 old Everest permit fee (US$11,000 -> 15,000)
+      and the other steps in that file. mysql2 advisory (high, unused by our code) for the next security round.
+- [x] 30 Dec: Bhutan tour (trek 54) updated in the CMS from the client's answers: 8 of 25 new photos (media 940-947), alts on 686-691, 7 new
+      panels (cost, hotels, meals, flights, visa/SDF, festivals, guides), 55 vague FAQs -> 20, hotel + meals per day, inclusions/exclusions, meta
+      ("9 days in Bhutan" was wrong: 7). Spec seo-plan/trip-upgrades/specs/nepal-bhutan-tour.json, backup full-54-2026-12-30.json.
+      Trip pages cache 24 h (`revalidate = 86400`): script edits show after that, after a Save in the admin, or after a deploy.
+      Tools: trek-upgrade now takes dayFields + exclusionsReplace; new scripts/.out/upload-media.ts (LIST=, OUT=).
+      Ask client: solo price 4,166 (site) or 4,666 (their note); 14+ price; Chitwan hotel; photo permission (one unused photo shows a
+      "HimaQuest Tours" sign). Bhutan Spirit Sanctuary left out: 5-star. Paro Tshechu 2027 published as 18-22 March (client said 19-22).
+- [x] 30 Dec: removed the hard-coded "5.0 (420 Reviews)" / "Certificate of Excellence" from all trip pages and the made-up defaults in
+      ReviewPlatforms (ratings now only from the CMS). Post 64: permit US$15,000 + new description (backup blog-64-2026-12-30.json).
+- [~] 30 Dec **Recovery plan: `seo-plan/2026-12-30-recovery-plan.md` (current priority).** Site-wide drop in two steps (~23 Nov, ~21 Dec) in line with the
+      Nov and Dec core updates. Stop new posts after 111; fix GBP (wrong category, slogan in name), reviews (15 vs median ~214), merge overlapping
+      posts, first-hand money pages, real links. Waiting: GSC access or Crawl stats/Links export, client material, OK on the merge list.
 - [ ] A6 Client stops self-clicking
 - [~] B Month 1 posts. Post 1 "Mardi Himal Trek Difficulty" is CMS draft **id 90** (30 Oct), waiting for Aryan to
       review/publish in the admin. Converter: `scripts/.out/md-to-draft.ts` (FILE=<md> DRY=1 → then without DRY). Source file:

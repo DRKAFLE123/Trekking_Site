@@ -5,7 +5,7 @@ import config from "../../payload/payload.config";
 // Trip page upgrade from a JSON spec (scripts/.out/trip-specs/<slug>.json). Backs up replaced fields first.
 //   SPEC=scripts/.out/trip-specs/x.json DRY=1 node --env-file=.env scripts/.out/trek-upgrade.mjs
 // Spec: { id, metaTitle?, metaDescription?, overview?: md, addPanels?: [{title, icon, md}], removePanels?: [title],
-//         replaceFaqs?: [{c, q, a(md)}], inclusionsReplace?: [[from, to]] }
+//         replaceFaqs?: [{c, q, a(md)}], inclusionsReplace?: [[from, to]], exclusionsReplace?: [[from, to]], dayFields?: {n: {accommodation, meals}} }
 // Markdown supported: paragraphs, "- " bullets, **bold**, [text](url), | tables |.
 const S = "https://natureheaventreks.com";
 const DRY = process.env.DRY === "1";
@@ -43,6 +43,8 @@ function rich(md: string) {
   const data: any = {};
   if (spec.set) Object.assign(data, spec.set); // plain fields, e.g. {title, duration}
   if (spec.dayTitles) data.dayByDayItinerary = (t.dayByDayItinerary || []).map((d: any, i: number) => (spec.dayTitles[i + 1] ? { ...d, title: spec.dayTitles[i + 1] } : d));
+  if (spec.dayFields) data.dayByDayItinerary = (data.dayByDayItinerary || t.dayByDayItinerary || []).map((d: any, i: number) => ({ ...d, ...(spec.dayFields[i + 1] || {}) })); // e.g. {"2": {accommodation, meals}}
+  if (spec.exclusionsReplace) { let s = JSON.stringify(t.exclusions); for (const [a, b] of spec.exclusionsReplace) { if (!s.includes(a)) throw new Error("exclusion not found: " + a); s = s.split(a).join(b); } data.exclusions = JSON.parse(s); }
   if (spec.metaTitle) data.metaTitle = spec.metaTitle;
   if (spec.metaDescription) data.metaDescription = spec.metaDescription;
   if (spec.overview) data.overview = rich(spec.overview);
@@ -55,7 +57,7 @@ function rich(md: string) {
     console.log(`panels: removed ${removed}${(spec.removePanels || []).length !== removed ? ` (of ${(spec.removePanels || []).length} requested!)` : ""}, added ${added.length}, total ${data.tripInfoSections.length}`);
   }
   if (spec.replaceFaqs) data.faqs = spec.replaceFaqs.map((f: any) => ({ question: f.q, category: f.c, answer: rich(f.a), isFeatured: false }));
-  if (spec.inclusionsReplace) { let s = JSON.stringify(t.inclusions); for (const [a, b] of spec.inclusionsReplace) s = s.split(a).join(b); data.inclusions = JSON.parse(s); }
+  if (spec.inclusionsReplace) { let s = JSON.stringify(t.inclusions); for (const [a, b] of spec.inclusionsReplace) { if (!s.includes(a)) console.warn("inclusion not found: " + a); s = s.split(a).join(b); } data.inclusions = JSON.parse(s); }
   const bad = JSON.stringify(data).match(/https:\/\/natureheaventreks\.com\/[^"]*/g) || [];
   console.log(`${t.id} ${t.slug}: fields ${Object.keys(data).join(", ")} | faqs ${(t.faqs || []).length} -> ${data.faqs ? data.faqs.length : "same"} | meta ${data.metaTitle ? data.metaTitle.length : "-"}/${data.metaDescription ? data.metaDescription.length : "-"}`);
   console.log("LINKS " + [...new Set(bad)].join(" "));
