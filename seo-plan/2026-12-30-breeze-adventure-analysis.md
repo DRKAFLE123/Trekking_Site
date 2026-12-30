@@ -59,5 +59,37 @@ Throughout: 3-5 real links a month.
 
 Beating them on **enquiries** can come much earlier than on visits. Count enquiries first.
 
+## Similarweb detail (screenshots from Aryan, Nov 2026, desktop only, estimates)
+| Source | Share | About, of 10.5K visits |
+|---|---|---|
+| Organic search | 40.21% | 4,200 |
+| Direct | 23.19% | 2,400 |
+| Referrals | 9.68% | 1,000 |
+| Paid (display 7.08, search 5.66, social 1.42) | 14.16% | 1,500 |
+| Email 4.03, affiliate 3.40, organic social 3.34, gen AI 1.97 | 12.74% | 1,300 |
+
+Shares are desktop only and applied here to all visits, so the right-hand column is rough.
+Countries: US 44.21%, India 24.22%, UK 14.93%, Nepal 11.59%, Australia 4.48%. US + UK + Australia = 63.6%.
+
+**The number to beat on Google is about 4,200 a month, not 10,500.** Paid visits can be bought by anyone.
+
+| Their top keyword | Visits | Their page | Ours |
+|---|---|---|---|
+| easy treks in nepal for december | 670 | Page about December treks, first published Oct 2020 (likely the one that ranks) | #95, published 13 Nov 2026, position 52 in Dec; barely says "easy" |
+| tenzing and edmund hillary | 360 | Aug 2026 post | none; skip, no buyers |
+| mount everest sleeping beauty | 250 | Apr 2024 post | short section in #38 after the merge; skip, no buyers |
+| annapurna trek january | 250 | ABC in January, May 2026, ~5,900 words with page furniture | #94 covers December to February, position 6 -> 13; no January in the title |
+| lobuche east summit | 180 | probably the trip page | /trips/lobuche-east-peak-climbing |
+
+Five keywords = 1,710 visits, about 40% of the organic estimate: a few pages carry them. About a third of that (610) is facts traffic.
+**Timing lesson:** their December page is six years old and their January page went up about eight months before January. Ours went up in the season itself.
+
+### Actions from this (not approved yet)
+1. Now: strengthen #94 for January (title, a January section with stop-by-stop temperatures and lodge status).
+2. Now: Lobuche East trip page: a summit-day section (route, hours, difficulty, camp).
+3. By June 2027: rework #95 around "easy treks in December", so it has months before the season.
+4. Ask the client if they sell a 4-5 day ABC from Pokhara: Breeze lists 4 days from US$399, our shortest is 9 days from US$666.
+5. Emails to past guests (their email share is 4%). Google Ads only as a small test, after enquiries are counted properly.
+
 ## Still unknown
-Their top keywords, countries and linking sites. Needs a Similarweb, Ahrefs or Semrush view: the "Keywords", "Geography" and "Backlinks" screens are enough.
+Full keyword list and linking sites.

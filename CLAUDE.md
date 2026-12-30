@@ -249,9 +249,10 @@ Targets: 100–300 real Google clicks/month by end of Nov 2026, 1,000–2,000 by
       posts, first-hand money pages, real links. Waiting: GSC access or Crawl stats/Links export, client material, OK on the merge list.
 - [~] 30 Dec: post list `seo-plan/2026-12-30-post-list.md` (15 merge, 17 improve, 16 watch, 35 keep). PROPOSAL, waiting for Aryan's OK.
       Posts 34, 66, 75 still say Langtang starts at Syabrubesi (wrong since the Aug 2026 flood): fix first once approved.
-- [~] 30 Dec: 14 overlapping posts merged (Aryan's OK): useful parts moved into the target posts/trips in the CMS, 301s in `next.config.mjs`, old posts
-      (36, 39, 29, 82, 110, 43, 34, 78, 60, 80, 86, 88, 26, 31) unpublished (still in the CMS). Backups of all edited docs: seo-plan/trip-upgrades/backup/merge-2026-12-30/ (local).
-      Langtang start fixed in posts 66 and 75. Held: post 22 -> /travel-info/facts-about-mt-everest (same title) instead of /regions/everest? Ask Aryan.
+- [x] 30 Dec: 15 overlapping posts merged (Aryan's OK): useful parts moved into the target posts/trips in the CMS, 301s in `next.config.mjs`, old posts
+      (36, 39, 29, 82, 110, 43, 34, 78, 60, 80, 86, 88, 26, 31, 22) unpublished (still in the CMS). Backups of all edited docs: seo-plan/trip-upgrades/backup/merge-2026-12-30/ (local).
+      Langtang start fixed in posts 66 and 75. Post 22 -> /travel-info/facts-about-mt-everest (page 290, facts moved; its false Pemba Dorje speed record left out).
+      Page 290 still says the Death Zone has "8%" of sea-level oxygen (it is about a third): not approved to edit.
       Still wrong, not approved to edit: trips 47, 48 and 28 start at Syabrubesi. Competitor analysis: `seo-plan/2026-12-30-breeze-adventure-analysis.md`.
 - [ ] A6 Client stops self-clicking
 - [~] B Month 1 posts. Post 1 "Mardi Himal Trek Difficulty" is CMS draft **id 90** (30 Oct), waiting for Aryan to

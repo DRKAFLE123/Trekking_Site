@@ -126,6 +126,7 @@ const nextConfig = {
       { source: "/blogs/does-the-gokyo-valley-trek-4750-m-need-to-cross-the-cho-la-pass-at-5420-m", destination: "/blogs/gokyo-lakes-trek-itinerary-and-cost", permanent: true },
       { source: "/blogs/sleeping-beauty-of-everest-the-true-story-of-francys-arsentiev", destination: "/blogs/why-are-bodies-never-recovered-from-mount-everest", permanent: true },
       { source: "/blogs/mountaineers-killed-in-the-broad-peak-avalanche-2026", destination: "/blogs/planning-an-expedition-to-nepals-8000m-mountains", permanent: true },
+      { source: "/blogs/adventure-trekking", destination: "/travel-info/facts-about-mt-everest", permanent: true },
     ];
   },
   async headers() {
