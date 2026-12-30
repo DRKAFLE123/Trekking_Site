@@ -735,19 +735,8 @@ export default function TrekDetailClient({ trek, similarTreks, testimonials, faq
             </div>
           </div>
 
-          {/* Rating strip */}
+          {/* Facts strip */}
           <div className="flex flex-wrap items-center gap-4 border-t border-[#F0F0F0] pt-4 mt-1">
-            <div className="flex items-center gap-1">
-              {[...Array(5)].map((_, i) => <FaStar key={i} className="text-[#F5A623] text-sm" />)}
-              <span className="text-[#1A1A2E] text-xs font-bold ml-1.5">5.0</span>
-              <span className="text-[#6B6B6B] text-xs font-semibold ml-0.5">(420 Reviews)</span>
-            </div>
-            <span className="h-4 w-px bg-[#E5E5E5]" />
-            <div className="flex items-center gap-1.5 text-xs text-[#6B6B6B]">
-              <span className="bg-emerald-700 text-white rounded-full px-2.5 py-0.5 text-[9px] font-bold">TripAdvisor</span>
-              <span className="font-semibold">Certificate of Excellence</span>
-            </div>
-            <span className="h-4 w-px bg-[#E5E5E5]" />
             <span className="text-xs text-[#6B6B6B] font-semibold flex items-center gap-1">
               🏔️ Max altitude: <strong className="text-[#1A1A2E] ml-1">{trek.maxAltitude?.toLocaleString()}m</strong>
             </span>

@@ -24,37 +24,8 @@ const getPlatformColor = (name: string) => {
 };
 
 export default function ReviewPlatforms({ platforms }: ReviewPlatformsProps) {
-  const defaultPlatforms: ReviewPlatform[] = [
-    {
-      name: "TripAdvisor",
-      rating: "5.0",
-      maxRating: "5.0",
-      reviewsCount: "2,234+ reviews",
-      badgeText: "Certificate of Excellence",
-      stars: 5,
-      url: undefined,
-    },
-    {
-      name: "Google Reviews",
-      rating: "5.0",
-      maxRating: "5.0",
-      reviewsCount: "823+ reviews",
-      badgeText: "Recommended Operator",
-      stars: 5,
-      url: undefined,
-    },
-    {
-      name: "Booking.com",
-      rating: "9.8",
-      maxRating: "10",
-      reviewsCount: "445+ recommend",
-      badgeText: "Exceptional Choice",
-      stars: 5,
-      url: undefined,
-    },
-  ];
-
-  const displayPlatforms = platforms && platforms.length > 0 ? platforms : defaultPlatforms;
+  // Ratings come only from the CMS (Site Settings > Review platforms); never show made-up defaults.
+  if (!platforms?.length) return null;
 
   return (
     <section className="bg-secondary/5 border-y border-secondary/15 py-12 px-6">
@@ -75,7 +46,7 @@ export default function ReviewPlatforms({ platforms }: ReviewPlatformsProps) {
 
           {/* Cards Container */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 w-full grow">
-            {displayPlatforms.map((platform, idx) => {
+            {platforms.map((platform, idx) => {
               const hasUrl = !!platform.url && platform.url.trim().length > 0;
               const cardClasses = `group bg-white p-6 rounded-xl shadow-sm border border-secondary/10 flex flex-col justify-between transition-all duration-300 ${
                 hasUrl
