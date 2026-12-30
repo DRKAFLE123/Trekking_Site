@@ -247,6 +247,12 @@ Targets: 100–300 real Google clicks/month by end of Nov 2026, 1,000–2,000 by
 - [~] 30 Dec **Recovery plan: `seo-plan/2026-12-30-recovery-plan.md` (current priority).** Site-wide drop in two steps (~23 Nov, ~21 Dec) in line with the
       Nov and Dec core updates. Stop new posts after 111; fix GBP (wrong category, slogan in name), reviews (15 vs median ~214), merge overlapping
       posts, first-hand money pages, real links. Waiting: GSC access or Crawl stats/Links export, client material, OK on the merge list.
+- [~] 30 Dec: post list `seo-plan/2026-12-30-post-list.md` (15 merge, 17 improve, 16 watch, 35 keep). PROPOSAL, waiting for Aryan's OK.
+      Posts 34, 66, 75 still say Langtang starts at Syabrubesi (wrong since the Aug 2026 flood): fix first once approved.
+- [~] 30 Dec: 14 overlapping posts merged (Aryan's OK): useful parts moved into the target posts/trips in the CMS, 301s in `next.config.mjs`, old posts
+      (36, 39, 29, 82, 110, 43, 34, 78, 60, 80, 86, 88, 26, 31) unpublished (still in the CMS). Backups of all edited docs: seo-plan/trip-upgrades/backup/merge-2026-12-30/ (local).
+      Langtang start fixed in posts 66 and 75. Held: post 22 -> /travel-info/facts-about-mt-everest (same title) instead of /regions/everest? Ask Aryan.
+      Still wrong, not approved to edit: trips 47, 48 and 28 start at Syabrubesi. Competitor analysis: `seo-plan/2026-12-30-breeze-adventure-analysis.md`.
 - [ ] A6 Client stops self-clicking
 - [~] B Month 1 posts. Post 1 "Mardi Himal Trek Difficulty" is CMS draft **id 90** (30 Oct), waiting for Aryan to
       review/publish in the admin. Converter: `scripts/.out/md-to-draft.ts` (FILE=<md> DRY=1 → then without DRY). Source file:

@@ -100,7 +100,7 @@
   {"source": "/everest-region-trek", "destination": "/regions/everest"},
   {"source": "/pasang-lhamu-gate-benning-of-everest-base-camp-trekking", "destination": "/regions/everest"},
   {"source": "/way-to-kala-phatter", "destination": "/blogs/does-the-everest-base-camp-trek-5364m-need-to-climb-the-kala-patthar-at-5545-m"},
-  {"source": "/kongma-la-5540m", "destination": "/blogs/does-the-island-peak-climb-6189m-need-to-cross-the-kongma-la-pass-5550m"},
+  {"source": "/kongma-la-5540m", "destination": "/trips/island-peak-climbing"},
   {"source": "/ranjola-pass-1", "destination": "/blogs/everest-base-camp-trek-with-cho-la-and-renjo-la-passes"},
   {"source": "/gokyo-lakes-trek-2025-a-trekkers-dream", "destination": "/trips/gokyo-ri-trek"},
   {"source": "/gokyo-lakes-trek-2025-a-trekkers-dream/:path*", "destination": "/trips/gokyo-ri-trek"},

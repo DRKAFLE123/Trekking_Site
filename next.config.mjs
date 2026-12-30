@@ -111,6 +111,21 @@ const nextConfig = {
       // Duplicate and thin posts merged (13 Nov 2026).
       { source: "/blogs/best-time-to-visit-nepal-season-by-season-guide", destination: "/blogs/best-time-to-visit-nepal", permanent: true },
       { source: "/blogs/culture-festivals-himalayan-trails-nepal", destination: "/travel-info/know-festival-in-nepal", permanent: true },
+      // Overlapping posts merged into one stronger page (30 Dec 2026, seo-plan/2026-12-30-post-list.md).
+      { source: "/blogs/everest-base-camp-trek-10-things-to-know-before-you-go", destination: "/trips/everest-base-camp-trek", permanent: true },
+      { source: "/blogs/why-tourists-love-to-travel-everest-base-camp-trek", destination: "/trips/everest-base-camp-trek", permanent: true },
+      { source: "/blogs/a-complete-guide-to-nepal-s-history-culture-nature-adventure-and-travel", destination: "/blogs/nepal-travel-guide-for-first-time-visitors", permanent: true },
+      { source: "/blogs/how-many-base-camp-treks-are-in-nepal", destination: "/blogs/top-7-best-base-camp-treks-in-nepal", permanent: true },
+      { source: "/blogs/cheapest-and-shortest-treks-in-nepal", destination: "/blogs/trekking-in-nepal-on-a-budget", permanent: true },
+      { source: "/blogs/nepal-flash-flood-2026-what-happened-who-s-affected-and-what-we-know-so-far", destination: "/blogs/is-it-safe-to-travel-to-nepal-after-floods-2026", permanent: true },
+      { source: "/blogs/langtang-valley-trek-a-complete-beginner-s-guide", destination: "/blogs/langtang-valley-trek-itinerary", permanent: true },
+      { source: "/blogs/culture-of-the-langtang-region", destination: "/blogs/kyanjin-gompa", permanent: true },
+      { source: "/blogs/does-the-manaslu-circuit-trek-need-a-guide", destination: "/blogs/trekking-in-nepal-without-a-guide", permanent: true },
+      { source: "/blogs/photography-guide-capturing-the-manaslu-circuit-trek", destination: "/trips/manaslu-circuit-trek", permanent: true },
+      { source: "/blogs/does-the-island-peak-climb-6189m-need-to-cross-the-kongma-la-pass-5550m", destination: "/trips/island-peak-climbing", permanent: true },
+      { source: "/blogs/does-the-gokyo-valley-trek-4750-m-need-to-cross-the-cho-la-pass-at-5420-m", destination: "/blogs/gokyo-lakes-trek-itinerary-and-cost", permanent: true },
+      { source: "/blogs/sleeping-beauty-of-everest-the-true-story-of-francys-arsentiev", destination: "/blogs/why-are-bodies-never-recovered-from-mount-everest", permanent: true },
+      { source: "/blogs/mountaineers-killed-in-the-broad-peak-avalanche-2026", destination: "/blogs/planning-an-expedition-to-nepals-8000m-mountains", permanent: true },
     ];
   },
   async headers() {
